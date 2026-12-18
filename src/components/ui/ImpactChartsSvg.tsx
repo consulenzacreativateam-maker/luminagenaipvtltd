@@ -2,16 +2,16 @@ export function ImpactChartsSvg() {
   return (
     <div className="mt-12 grid gap-6 lg:grid-cols-3">
       {/* Chart 1: API Cost Optimization */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
         <div className="flex items-center justify-between">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-600">
             COST TELEMETRY
           </span>
-          <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-700">
+          <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-300">
             -42% Spend
           </span>
         </div>
-        <h3 className="mt-2 text-base font-semibold text-slate-900">
+        <h3 className="mt-2 text-base font-semibold text-zinc-100">
           Tiered Gateway &amp; Semantic Cache
         </h3>
         <svg
@@ -34,8 +34,8 @@ export function ImpactChartsSvg() {
           </text>
 
           {/* Bar 2: Routed */}
-          <rect x="134" y="54" width="52" height="66" rx="6" fill="#818cf8" />
-          <text x="160" y="46" textAnchor="middle" fill="#4f46e5" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="600">
+          <rect x="134" y="54" width="52" height="66" rx="6" fill="#34d399" />
+          <text x="160" y="46" textAnchor="middle" fill="#059669" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="600">
             72%
           </text>
           <text x="160" y="138" textAnchor="middle" fill="#475569" fontSize="10.5">
@@ -43,7 +43,7 @@ export function ImpactChartsSvg() {
           </text>
 
           {/* Bar 3: Cached + Routed */}
-          <rect x="222" y="67" width="52" height="53" rx="6" fill="#4f46e5" />
+          <rect x="222" y="67" width="52" height="53" rx="6" fill="#059669" />
           <text x="248" y="59" textAnchor="middle" fill="#312e81" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">
             58%
           </text>
@@ -54,7 +54,7 @@ export function ImpactChartsSvg() {
       </div>
 
       {/* Chart 2: Grounded Retrieval Accuracy */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
         <div className="flex items-center justify-between">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-cyan-700">
             EVALUATION BENCHMARK
@@ -63,7 +63,7 @@ export function ImpactChartsSvg() {
             96%+ Grounded
           </span>
         </div>
-        <h3 className="mt-2 text-base font-semibold text-slate-900">
+        <h3 className="mt-2 text-base font-semibold text-zinc-100">
           Citation-Gated RAG Precision
         </h3>
         <svg
@@ -113,16 +113,16 @@ export function ImpactChartsSvg() {
       </div>
 
       {/* Chart 3: Back-Office Throughput */}
-      <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-700">
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-300">
             OPERATIONS VELOCITY
           </span>
-          <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-700">
+          <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-300">
             4x Faster
           </span>
         </div>
-        <h3 className="mt-2 text-base font-semibold text-slate-900">
+        <h3 className="mt-2 text-base font-semibold text-zinc-100">
           Document &amp; Invoice Automation
         </h3>
         <svg
@@ -145,11 +145,11 @@ export function ImpactChartsSvg() {
           <text x="12" y="76" fill="#334155" fontSize="11.5" fontWeight="600">
             Due-Diligence Review Speedup
           </text>
-          <text x="308" y="76" textAnchor="end" fill="#4f46e5" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">
+          <text x="308" y="76" textAnchor="end" fill="#059669" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">
             68%
           </text>
           <rect x="12" y="84" width="296" height="12" rx="6" fill="#e2e8f0" />
-          <rect x="12" y="84" width="201" height="12" rx="6" fill="#6366f1" />
+          <rect x="12" y="84" width="201" height="12" rx="6" fill="#10b981" />
 
           {/* Metric 3 */}
           <text x="12" y="124" fill="#334155" fontSize="11.5" fontWeight="600">

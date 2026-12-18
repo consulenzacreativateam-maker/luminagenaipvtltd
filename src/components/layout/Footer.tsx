@@ -11,8 +11,8 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-emerald-400/40 bg-emerald-500/15 font-mono text-xs font-bold text-emerald-300">
-                VX
+              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-emerald-400/40 bg-emerald-500/100/15 font-mono text-xs font-bold text-emerald-300">
+                LA
               </span>
               <span className="text-base font-semibold text-white">{siteConfig.name}</span>
             </div>

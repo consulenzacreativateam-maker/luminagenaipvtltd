@@ -18,7 +18,7 @@ export function SectionHeader({
       </p>
       <h2
         className={`mt-3 text-3xl font-semibold tracking-tight sm:text-4xl ${
-          dark ? 'text-white' : 'text-slate-900'
+          dark ? 'text-white' : 'text-zinc-100'
         }`}
       >
         {title}
@@ -26,7 +26,7 @@ export function SectionHeader({
       {description ? (
         <p
           className={`mt-4 text-base leading-relaxed sm:text-lg ${
-            dark ? 'text-slate-300' : 'text-slate-600'
+            dark ? 'text-slate-300' : 'text-zinc-400'
           }`}
         >
           {description}

@@ -63,7 +63,7 @@ export default function HomePage() {
       <section className="relative overflow-hidden bg-zinc-950 bg-enterprise-grid text-white">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-1 font-mono text-xs font-medium text-emerald-300">
+            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/100/10 px-3.5 py-1 font-mono text-xs font-medium text-emerald-300">
               ENTERPRISE AI &amp; LLM ENGINEERING
             </p>
             <h1 className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -117,7 +117,7 @@ export default function HomePage() {
           {SERVICES.map((service) => (
             <div
               key={service.slug}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 shadow-xs transition-shadow hover:shadow-md"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/80 p-7 shadow-xs transition-shadow hover:shadow-md"
             >
               <div>
                 <div className="flex items-center gap-4">
@@ -126,12 +126,12 @@ export default function HomePage() {
                     {service.eyebrow}
                   </p>
                 </div>
-                <h3 className="mt-4 text-xl font-semibold text-slate-900">{service.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-slate-600">{service.summary}</p>
-                <ul className="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
+                <h3 className="mt-4 text-xl font-semibold text-zinc-100">{service.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-400">{service.summary}</p>
+                <ul className="mt-5 space-y-2 border-t border-zinc-800/80 pt-4 text-sm text-zinc-300">
                   {service.deliverables.slice(0, 3).map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500/100" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -151,7 +151,7 @@ export default function HomePage() {
       </section>
 
       {/* B2B Engagement & Invoicing Model */}
-      <section className="border-y border-slate-200 bg-white">
+      <section className="border-y border-zinc-800 bg-zinc-900/80">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="COMMERCIAL MODEL"
@@ -165,18 +165,18 @@ export default function HomePage() {
             {ENGAGEMENT_PHASES.map((phase) => (
               <div
                 key={phase.step}
-                className="rounded-2xl border border-slate-200 bg-slate-50 p-6"
+                className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6"
               >
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-sm font-bold text-emerald-600">
                     PHASE {phase.step}
                   </span>
-                  <span className="rounded-md bg-slate-200/80 px-2.5 py-0.5 font-mono text-xs font-medium text-slate-700">
+                  <span className="rounded-md bg-slate-200/80 px-2.5 py-0.5 font-mono text-xs font-medium text-zinc-300">
                     {phase.duration}
                   </span>
                 </div>
-                <h3 className="mt-4 text-lg font-semibold text-slate-900">{phase.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                <h3 className="mt-4 text-lg font-semibold text-zinc-100">{phase.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">
                   {phase.description}
                 </p>
               </div>
@@ -207,20 +207,20 @@ export default function HomePage() {
           {featuredCases.map((cs) => (
             <article
               key={cs.slug}
-              className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs"
             >
               <div>
-                <span className="inline-block rounded-md bg-emerald-50 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-700">
+                <span className="inline-block rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
                   {cs.industry}
                 </span>
-                <h3 className="mt-4 text-lg font-semibold text-slate-900">{cs.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-600">{cs.challenge}</p>
+                <h3 className="mt-4 text-lg font-semibold text-zinc-100">{cs.title}</h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">{cs.challenge}</p>
               </div>
-              <div className="mt-6 border-t border-slate-100 pt-4">
+              <div className="mt-6 border-t border-zinc-800/80 pt-4">
                 <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">
                   Key Outcome
                 </p>
-                <p className="mt-1 text-sm font-medium text-slate-900">{cs.outcomes[0]}</p>
+                <p className="mt-1 text-sm font-medium text-zinc-100">{cs.outcomes[0]}</p>
                 <Link
                   href={`/case-studies#${cs.slug}`}
                   className="mt-4 inline-block text-sm font-semibold text-emerald-600 hover:text-emerald-500"

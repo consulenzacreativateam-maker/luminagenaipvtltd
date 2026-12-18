@@ -54,10 +54,10 @@ export default function AboutPage() {
           {PRINCIPLES.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs"
+              className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs"
             >
-              <h2 className="text-xl font-semibold text-slate-900">{item.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.body}</p>
+              <h2 className="text-xl font-semibold text-zinc-100">{item.title}</h2>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-400">{item.body}</p>
             </div>
           ))}
         </div>
@@ -67,19 +67,19 @@ export default function AboutPage() {
           <SecurityShieldSvg />
         </div>
 
-        <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
+        <div className="mt-10 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
               CORPORATE PROFILE
             </p>
-            <h2 className="mt-2 text-2xl font-semibold text-slate-900">{siteConfig.legalName}</h2>
-            <p className="mt-2 text-sm text-slate-600">
+            <h2 className="mt-2 text-2xl font-semibold text-zinc-100">{siteConfig.legalName}</h2>
+            <p className="mt-2 text-sm text-zinc-400">
               Operating Model: {siteConfig.operatingMode}
             </p>
             {address ? (
-              <p className="mt-1 text-sm text-slate-600">Registered Office: {address}</p>
+              <p className="mt-1 text-sm text-zinc-400">Registered Office: {address}</p>
             ) : null}
-            <p className="mt-1 text-sm text-slate-600">
+            <p className="mt-1 text-sm text-zinc-400">
               Official Contact:{' '}
               <a
                 href={`mailto:${siteConfig.email}`}

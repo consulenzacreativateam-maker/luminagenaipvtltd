@@ -6,7 +6,7 @@ interface FlowStep {
 const SERVICE_FLOWS: Record<string, { title: string; accent: string; steps: FlowStep[] }> = {
   'llm-api-gateways': {
     title: 'GATEWAY ROUTING FLOW',
-    accent: '#6366f1',
+    accent: '#10b981',
     steps: [
       { label: 'Client Apps', sub: 'Unified SDK' },
       { label: 'PII & Quota', sub: 'Redact + Limit' },
@@ -50,7 +50,7 @@ export function ServiceFlowDiagram({ slug }: { slug: string }) {
   const flow = SERVICE_FLOWS[slug] ?? SERVICE_FLOWS['llm-api-gateways'];
 
   return (
-    <div className="mt-8 rounded-xl border border-slate-200 bg-zinc-950 p-4 text-white">
+    <div className="mt-8 rounded-xl border border-zinc-800 bg-zinc-950 p-4 text-white">
       <div className="mb-3 flex items-center justify-between border-b border-slate-800 pb-2">
         <span className="font-mono text-[10px] font-semibold tracking-[0.18em] text-emerald-300">
           {flow.title}

@@ -18,7 +18,7 @@ const METRICS: Record<DiagramId, MetricSpec> = {
     afterPct: 58,
     beforeLabel: 'Before (Direct Keys)',
     afterLabel: 'After (Vexora Gateway)',
-    accent: '#6366f1',
+    accent: '#10b981',
   },
   'legal-rag': {
     primaryLabel: 'Contract Review Time',
@@ -55,7 +55,7 @@ export function CaseStudyMetricSvg({ diagramId }: { diagramId: DiagramId }) {
   const afterW = Math.round((m.afterPct / 100) * 280);
 
   return (
-    <div className="rounded-xl border border-slate-200 bg-slate-50 p-4">
+    <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-4">
       <div className="flex items-center justify-between">
         <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500">
           {m.primaryLabel}

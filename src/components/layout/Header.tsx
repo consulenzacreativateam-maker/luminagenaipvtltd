@@ -20,8 +20,8 @@ export function Header() {
           href="/"
           className="flex items-center gap-3 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-400"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-400/40 bg-emerald-500/15 font-mono text-sm font-bold text-emerald-300">
-            VX
+          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-400/40 bg-emerald-500/100/15 font-mono text-sm font-bold text-emerald-300">
+            LA
           </span>
           <span className="flex flex-col leading-tight">
             <span className="text-sm font-semibold tracking-tight text-white sm:text-base">

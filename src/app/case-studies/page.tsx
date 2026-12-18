@@ -31,19 +31,19 @@ export default function CaseStudiesPage() {
           <article
             key={cs.slug}
             id={cs.slug}
-            className="scroll-mt-24 rounded-2xl border border-slate-200 bg-white p-8 shadow-xs sm:p-10"
+            className="scroll-mt-24 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs sm:p-10"
           >
-            <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-6 sm:flex-row sm:items-center">
+            <div className="flex flex-col justify-between gap-4 border-b border-zinc-800/80 pb-6 sm:flex-row sm:items-center">
               <div>
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="rounded-md bg-emerald-50 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-700">
+                  <span className="rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
                     {cs.industry}
                   </span>
                   <span className="font-mono text-xs text-slate-500">
                     {cs.engagementType}
                   </span>
                 </div>
-                <h2 className="mt-3 text-2xl font-semibold text-slate-900 sm:text-3xl">
+                <h2 className="mt-3 text-2xl font-semibold text-zinc-100 sm:text-3xl">
                   {cs.title}
                 </h2>
               </div>
@@ -62,13 +62,13 @@ export default function CaseStudiesPage() {
                   <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
                     Client Challenge
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{cs.challenge}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">{cs.challenge}</p>
                 </div>
                 <div>
                   <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
                     Engineering Solution
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600">{cs.solution}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">{cs.solution}</p>
                 </div>
               </div>
 
@@ -80,7 +80,7 @@ export default function CaseStudiesPage() {
                   <ul className="mt-3 space-y-2.5 text-sm font-medium text-slate-800">
                     {cs.outcomes.map((outcome) => (
                       <li key={outcome} className="flex items-start gap-2.5">
-                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
+                        <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500/100" />
                         <span>{outcome}</span>
                       </li>
                     ))}
@@ -95,7 +95,7 @@ export default function CaseStudiesPage() {
                     {cs.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md border border-slate-200 bg-slate-50 px-3 py-1 font-mono text-xs text-slate-700"
+                        className="rounded-md border border-zinc-800 bg-zinc-950 px-3 py-1 font-mono text-xs text-zinc-300"
                       >
                         {tech}
                       </span>

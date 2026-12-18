@@ -2,7 +2,7 @@ export function ServiceIcon({ slug }: { slug: string }) {
   switch (slug) {
     case 'llm-api-gateways':
       return (
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-600">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-500/10 text-emerald-600">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-6 w-6" aria-hidden="true">
             <rect x="3" y="4" width="6" height="6" rx="1.5" />
             <rect x="15" y="4" width="6" height="6" rx="1.5" />
@@ -23,7 +23,7 @@ export function ServiceIcon({ slug }: { slug: string }) {
       );
     case 'workflow-agents':
       return (
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-500/10 text-emerald-300">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-6 w-6" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4" />
             <path strokeLinecap="round" strokeLinejoin="round" d="M12 3l7 4v5c0 4.5-3 8.2-7 9.5C8 20.2 5 16.5 5 12V7l7-4z" />
@@ -32,7 +32,7 @@ export function ServiceIcon({ slug }: { slug: string }) {
       );
     default:
       return (
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-slate-200 bg-slate-100 text-slate-700">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-zinc-800 bg-slate-100 text-zinc-300">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-6 w-6" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" d="M3 12h4l3-7 4 14 3-7h4" />
           </svg>

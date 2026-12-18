@@ -10,7 +10,7 @@ interface MailtoButtonProps {
 
 const VARIANT_STYLES: Record<NonNullable<MailtoButtonProps['variant']>, string> = {
   primary:
-    'bg-emerald-500 text-white hover:bg-emerald-400 shadow-sm shadow-emerald-500/25 border border-emerald-400/30',
+    'bg-emerald-500/100 text-white hover:bg-emerald-400 shadow-sm shadow-emerald-500/25 border border-emerald-400/30',
   secondary:
     'bg-slate-900 text-white hover:bg-slate-800 border border-slate-700',
   outline:

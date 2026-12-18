@@ -1,6 +1,6 @@
 export function SecurityShieldSvg() {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-zinc-950 p-6 text-white">
+    <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 text-white">
       <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
         SECURITY &amp; GOVERNANCE BOUNDARY
       </p>
@@ -19,12 +19,12 @@ export function SecurityShieldSvg() {
         <text x="106" y="79" textAnchor="middle" fill="#f8fafc" fontSize="13" fontWeight="600">Corporate SSO</text>
         <text x="106" y="99" textAnchor="middle" fill="#94a3b8" fontSize="11">RBAC &amp; Audit Logs</text>
 
-        <path d="M192 84h28" stroke="#818cf8" strokeWidth="2" />
-        <rect x="224" y="48" width="160" height="72" rx="10" fill="#020617" stroke="#6366f1" />
+        <path d="M192 84h28" stroke="#34d399" strokeWidth="2" />
+        <rect x="224" y="48" width="160" height="72" rx="10" fill="#020617" stroke="#10b981" />
         <text x="304" y="79" textAnchor="middle" fill="#f8fafc" fontSize="13" fontWeight="600">PII Guardrail</text>
-        <text x="304" y="99" textAnchor="middle" fill="#a5b4fc" fontSize="11">Masking &amp; Schema</text>
+        <text x="304" y="99" textAnchor="middle" fill="#6ee7b7" fontSize="11">Masking &amp; Schema</text>
 
-        <path d="M390 84h28" stroke="#818cf8" strokeWidth="2" />
+        <path d="M390 84h28" stroke="#34d399" strokeWidth="2" />
         <rect x="422" y="48" width="160" height="72" rx="10" fill="#020617" stroke="#475569" />
         <text x="502" y="79" textAnchor="middle" fill="#f8fafc" fontSize="13" fontWeight="600">Private Vector DB</text>
         <text x="502" y="99" textAnchor="middle" fill="#94a3b8" fontSize="11">Encrypted Storage</text>

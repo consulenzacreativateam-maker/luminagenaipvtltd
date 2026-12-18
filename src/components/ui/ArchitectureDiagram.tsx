@@ -74,7 +74,7 @@ export function ArchitectureDiagram({ diagramId }: { diagramId: DiagramId }) {
             markerHeight="6"
             orient="auto-start-reverse"
           >
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8" />
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
           </marker>
         </defs>
 
@@ -102,7 +102,7 @@ export function ArchitectureDiagram({ diagramId }: { diagramId: DiagramId }) {
                 width={width}
                 height={4}
                 rx={2}
-                fill={index === 3 ? '#22d3ee' : '#6366f1'}
+                fill={index === 3 ? '#22d3ee' : '#10b981'}
               />
               <text
                 x={x + 14}
@@ -129,7 +129,7 @@ export function ArchitectureDiagram({ diagramId }: { diagramId: DiagramId }) {
                   y1={y + height / 2}
                   x2={x + width + 21}
                   y2={y + height / 2}
-                  stroke="#818cf8"
+                  stroke="#34d399"
                   strokeWidth={1.75}
                   markerEnd={`url(#arrow-${diagramId})`}
                 />

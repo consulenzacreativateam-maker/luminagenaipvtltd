@@ -7,13 +7,13 @@ export function ModelEcosystemSvg() {
   ];
 
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
-      <div className="flex flex-col justify-between gap-2 border-b border-slate-100 pb-4 sm:flex-row sm:items-center">
+    <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
+      <div className="flex flex-col justify-between gap-2 border-b border-zinc-800/80 pb-4 sm:flex-row sm:items-center">
         <div>
           <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-600">
             VENDOR-NEUTRAL ROUTING MATRIX
           </p>
-          <h3 className="mt-1 text-lg font-semibold text-slate-900">
+          <h3 className="mt-1 text-lg font-semibold text-zinc-100">
             Zero Lock-In Across Foundation Models
           </h3>
         </div>
@@ -34,16 +34,16 @@ export function ModelEcosystemSvg() {
           ERP / CRM / Internal
         </text>
 
-        <line x1="178" y1="75" x2="236" y2="75" stroke="#6366f1" strokeWidth="2" />
+        <line x1="178" y1="75" x2="236" y2="75" stroke="#10b981" strokeWidth="2" />
 
-        <rect x="238" y="28" width="176" height="94" rx="14" fill="#312e81" stroke="#6366f1" strokeWidth="2" />
+        <rect x="238" y="28" width="176" height="94" rx="14" fill="#312e81" stroke="#10b981" strokeWidth="2" />
         <text x="326" y="62" textAnchor="middle" fill="#fff" fontSize="13.5" fontWeight="700">
           Vexora Abstraction
         </text>
         <text x="326" y="82" textAnchor="middle" fill="#c7d2fe" fontSize="10.5" fontFamily="ui-monospace, monospace">
           Fallback + Eval + PII
         </text>
-        <text x="326" y="100" textAnchor="middle" fill="#a5b4fc" fontSize="10" fontFamily="ui-monospace, monospace">
+        <text x="326" y="100" textAnchor="middle" fill="#6ee7b7" fontSize="10" fontFamily="ui-monospace, monospace">
           Zero-Retention Policy
         </text>
 
@@ -51,7 +51,7 @@ export function ModelEcosystemSvg() {
           const y = 8 + idx * 35;
           return (
             <g key={p.name}>
-              <line x1="416" y1="75" x2="486" y2={y + 14} stroke="#818cf8" strokeWidth="1.5" />
+              <line x1="416" y1="75" x2="486" y2={y + 14} stroke="#34d399" strokeWidth="1.5" />
               <rect x="490" y={y} width="250" height="28" rx="7" fill="#f8fafc" stroke="#cbd5e1" />
               <text x="506" y={y + 18} fill="#0f172a" fontSize="11.5" fontWeight="600">
                 {p.name}

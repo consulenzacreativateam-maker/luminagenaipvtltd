@@ -8,7 +8,7 @@ export function HeroVisual() {
             ENTERPRISE AI ARCHITECTURE
           </span>
         </div>
-        <span className="rounded bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
+        <span className="rounded bg-emerald-500/100/15 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
           ZERO RETENTION
         </span>
       </div>
@@ -21,7 +21,7 @@ export function HeroVisual() {
       >
         <defs>
           <linearGradient id="hero-glow" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#6366f1" stopOpacity="0.22" />
+            <stop offset="0%" stopColor="#10b981" stopOpacity="0.22" />
             <stop offset="100%" stopColor="#22d3ee" stopOpacity="0.08" />
           </linearGradient>
           <marker
@@ -33,7 +33,7 @@ export function HeroVisual() {
             markerHeight="5"
             orient="auto"
           >
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#818cf8" />
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#34d399" />
           </marker>
         </defs>
 
@@ -48,7 +48,7 @@ export function HeroVisual() {
 
           <rect x="32" y="56" width="136" height="58" rx="10" fill="#0f172a" stroke="#334155" strokeWidth="1.5" />
           <circle cx="52" cy="85" r="10" fill="#312e81" />
-          <path d="M48 85h8M52 81v8" stroke="#a5b4fc" strokeWidth="1.8" strokeLinecap="round" />
+          <path d="M48 85h8M52 81v8" stroke="#6ee7b7" strokeWidth="1.8" strokeLinecap="round" />
           <text x="70" y="81" fill="#f8fafc" fontSize="12" fontWeight="600">Documents</text>
           <text x="70" y="97" fill="#94a3b8" fontSize="10">PDFs, SOPs, Wikis</text>
 
@@ -66,13 +66,13 @@ export function HeroVisual() {
         </g>
 
         {/* Arrows Left -> Center */}
-        <line x1="170" y1="85" x2="204" y2="140" stroke="#6366f1" strokeWidth="1.6" strokeDasharray="4 3" markerEnd="url(#hero-arrow)" />
-        <line x1="170" y1="161" x2="204" y2="161" stroke="#6366f1" strokeWidth="1.8" markerEnd="url(#hero-arrow)" />
-        <line x1="170" y1="237" x2="204" y2="182" stroke="#6366f1" strokeWidth="1.6" strokeDasharray="4 3" markerEnd="url(#hero-arrow)" />
+        <line x1="170" y1="85" x2="204" y2="140" stroke="#10b981" strokeWidth="1.6" strokeDasharray="4 3" markerEnd="url(#hero-arrow)" />
+        <line x1="170" y1="161" x2="204" y2="161" stroke="#10b981" strokeWidth="1.8" markerEnd="url(#hero-arrow)" />
+        <line x1="170" y1="237" x2="204" y2="182" stroke="#10b981" strokeWidth="1.6" strokeDasharray="4 3" markerEnd="url(#hero-arrow)" />
 
         {/* Center Hub: Vexora Gateway */}
         <g>
-          <rect x="208" y="82" width="134" height="158" rx="14" fill="#020617" stroke="#6366f1" strokeWidth="2" />
+          <rect x="208" y="82" width="134" height="158" rx="14" fill="#020617" stroke="#10b981" strokeWidth="2" />
           <rect x="208" y="82" width="134" height="28" rx="14" fill="#312e81" />
           <text x="275" y="100" textAnchor="middle" fill="#e0e7ff" fontSize="10" fontFamily="ui-monospace, monospace" fontWeight="700">
             VEXORA CORE
@@ -107,7 +107,7 @@ export function HeroVisual() {
           <text x="394" y="134" fill="#34d399" fontSize="10" fontFamily="ui-monospace, monospace">99.98% Failover</text>
 
           <rect x="380" y="170" width="112" height="96" rx="10" fill="#0f172a" stroke="#334155" strokeWidth="1.5" />
-          <text x="394" y="194" fill="#a5b4fc" fontSize="10" fontFamily="ui-monospace, monospace" fontWeight="700">
+          <text x="394" y="194" fill="#6ee7b7" fontSize="10" fontFamily="ui-monospace, monospace" fontWeight="700">
             VERIFIED ROI
           </text>
           <text x="394" y="214" fill="#f8fafc" fontSize="12" fontWeight="600">Cited Answers</text>
