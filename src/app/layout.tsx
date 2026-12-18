@@ -1,33 +1,37 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { COMPANY, ORGANIZATION_JSON_LD } from "@/lib/company";
+import type { Metadata } from 'next';
+import { Inter, JetBrains_Mono } from 'next/font/google';
+import './globals.css';
+import { siteConfig } from '@/config/site';
+import { Header } from '@/components/layout/Header';
+import { Footer } from '@/components/layout/Footer';
+import { JsonLd } from '@/components/seo/JsonLd';
 
-const inter = Inter({ subsets: ["latin"], display: "swap" });
+const inter = Inter({
+  subsets: ['latin'],
+  variable: '--font-sans',
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ['latin'],
+  variable: '--font-mono',
+});
 
 export const metadata: Metadata = {
-  metadataBase: new URL(COMPANY.url),
+  metadataBase: new URL(siteConfig.domain),
   title: {
-    default: `${COMPANY.name} | ${COMPANY.tagline}`,
-    template: `%s | ${COMPANY.name}`,
+    default: `${siteConfig.name} | ${siteConfig.tagline}`,
+    template: `%s | ${siteConfig.name}`,
   },
-  description: COMPANY.description,
-  alternates: {
-    canonical: "/",
-  },
+  description: siteConfig.description,
   openGraph: {
-    type: "website",
-    url: COMPANY.url,
-    title: `${COMPANY.name} | ${COMPANY.tagline}`,
-    description: COMPANY.description,
-    siteName: COMPANY.name,
+    type: 'website',
+    url: siteConfig.domain,
+    siteName: siteConfig.name,
+    title: `${siteConfig.name} | ${siteConfig.tagline}`,
+    description: siteConfig.description,
   },
-  twitter: {
-    card: "summary_large_image",
-    title: `${COMPANY.name} | ${COMPANY.tagline}`,
-    description: COMPANY.description,
+  alternates: {
+    canonical: '/',
   },
 };
 
@@ -37,17 +41,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
-      <body
-        className={`${inter.className} min-h-screen bg-slate-950 text-slate-100 antialiased flex flex-col`}
-      >
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(ORGANIZATION_JSON_LD),
-          }}
-        />
-        <Navbar />
+    <html lang="en" className={`${inter.variable} ${jetbrainsMono.variable}`}>
+      <body className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+        <JsonLd />
+        <Header />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>

@@ -1,79 +1,104 @@
-import type { Metadata } from "next";
-import { Shield, Target, Cpu } from "lucide-react";
-import { MotionSection } from "@/components/MotionSection";
-import { CompanyInfoSection } from "@/components/CompanyInfoSection";
-import { COMPANY } from "@/lib/company";
+import type { Metadata } from 'next';
+import { siteConfig } from '@/config/site';
+import { INQUIRY_TEMPLATES } from '@/lib/mailto';
+import { buildPageMetadata } from '@/lib/seo';
+import { SectionHeader } from '@/components/ui/SectionHeader';
+import { MailtoButton } from '@/components/ui/MailtoButton';
+import { SecurityShieldSvg } from '@/components/ui/SecurityShieldSvg';
+import { ModelEcosystemSvg } from '@/components/ui/ModelEcosystemSvg';
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description: `Learn about ${COMPANY.name}, our engineering philosophy, and our registered office in Ludhiana, Punjab, India.`,
-  alternates: {
-    canonical: "/about",
+export const metadata: Metadata = buildPageMetadata(
+  'About & Governance',
+  'Learn about Vexora Digital Solutions, our Global / Remote-First engineering model, vendor-neutral LLM strategy, and enterprise security standards.',
+  '/about'
+);
+
+const PRINCIPLES = [
+  {
+    title: 'Engineering Over Hype',
+    body: 'We do not sell flashy chat demos. Every system we deliver is measured by latency, retrieval precision, deterministic schema compliance, and unit cost per transaction.',
   },
-};
+  {
+    title: 'Vendor-Neutral Architecture',
+    body: 'Foundation models evolve quarterly. We design abstraction gateways and evaluation suites so your organization can switch or blend OpenAI, Anthropic, Gemini, and self-hosted weights without rewriting business logic.',
+  },
+  {
+    title: 'Strict Data Ownership',
+    body: 'Your prompts, documents, and embeddings remain inside your cloud boundary. We configure enterprise API endpoints with zero retention and zero upstream training.',
+  },
+  {
+    title: 'B2B Commercial Clarity',
+    body: 'Every engagement starts with a written technical specification, milestone-based invoicing, and clear SLA terms—built for smooth legal and procurement sign-off.',
+  },
+];
 
 export default function AboutPage() {
+  const primaryInquiry = INQUIRY_TEMPLATES[0];
+  const address = siteConfig.registeredAddress?.trim();
+
   return (
     <>
-      <section className="border-b border-slate-800/80 py-16 sm:py-24">
+      <section className="bg-slate-950 bg-enterprise-grid py-16 text-white sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-          <MotionSection className="max-w-3xl">
-            <h1 className="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-              About {COMPANY.name}
-            </h1>
-            <p className="mt-5 text-lg leading-relaxed text-slate-300">
-              {COMPANY.name} is an artificial intelligence and software
-              engineering company headquartered in Ludhiana, Punjab, India. We
-              focus on turning complex data and operational workflows into
-              dependable, production-grade software.
-            </p>
-          </MotionSection>
-
-          <div className="mt-14 grid gap-6 md:grid-cols-3">
-            <MotionSection delay={0.05}>
-              <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
-                <Target className="h-6 w-6 text-sky-400" />
-                <h2 className="mt-4 text-lg font-semibold text-white">
-                  Our Mission
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  To make applied artificial intelligence practical,
-                  transparent, and accessible for growing and established
-                  enterprises.
-                </p>
-              </div>
-            </MotionSection>
-
-            <MotionSection delay={0.1}>
-              <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
-                <Cpu className="h-6 w-6 text-sky-400" />
-                <h2 className="mt-4 text-lg font-semibold text-white">
-                  Engineering Rigor
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  We prioritize clean architecture, measurable accuracy, and
-                  maintainable systems over hype.
-                </p>
-              </div>
-            </MotionSection>
-
-            <MotionSection delay={0.15}>
-              <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6">
-                <Shield className="h-6 w-6 text-sky-400" />
-                <h2 className="mt-4 text-lg font-semibold text-white">
-                  Data Stewardship
-                </h2>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                  Client data privacy, compliance, and security are embedded
-                  into every stage of our delivery lifecycle.
-                </p>
-              </div>
-            </MotionSection>
-          </div>
+          <SectionHeader
+            eyebrow="ABOUT VEXORA"
+            title="Dedicated to Production-Grade AI Infrastructure"
+            description={`${siteConfig.name} operates as a ${siteConfig.operatingMode} B2B AI engineering practice partnering with technical leaders worldwide.`}
+            dark
+          />
         </div>
       </section>
 
-      <CompanyInfoSection />
+      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
+        <div className="grid gap-6 md:grid-cols-2">
+          {PRINCIPLES.map((item) => (
+            <div
+              key={item.title}
+              className="rounded-2xl border border-slate-200 bg-white p-8 shadow-xs"
+            >
+              <h2 className="text-xl font-semibold text-slate-900">{item.title}</h2>
+              <p className="mt-3 text-sm leading-relaxed text-slate-600">{item.body}</p>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-10 space-y-8">
+          <ModelEcosystemSvg />
+          <SecurityShieldSvg />
+        </div>
+
+        <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
+          <div>
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-indigo-600">
+              CORPORATE PROFILE
+            </p>
+            <h2 className="mt-2 text-2xl font-semibold text-slate-900">{siteConfig.legalName}</h2>
+            <p className="mt-2 text-sm text-slate-600">
+              Operating Model: {siteConfig.operatingMode}
+            </p>
+            {address ? (
+              <p className="mt-1 text-sm text-slate-600">Registered Office: {address}</p>
+            ) : null}
+            <p className="mt-1 text-sm text-slate-600">
+              Official Contact:{' '}
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="font-medium text-indigo-600 hover:text-indigo-500"
+              >
+                {siteConfig.email}
+              </a>
+            </p>
+          </div>
+          <div className="mt-6 sm:mt-0">
+            <MailtoButton
+              label="Connect With Leadership"
+              subject={primaryInquiry.subject}
+              body={primaryInquiry.body}
+              variant="secondary"
+            />
+          </div>
+        </div>
+      </section>
     </>
   );
 }
