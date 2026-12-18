@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LUMINAGEN AI PRIVATE LIMITED
 
-## Getting Started
+Official corporate website for **LUMINAGEN AI PRIVATE LIMITED** (`https://luminagenaipvtltd.com`).
 
-First, run the development server:
+## Registered Office
+LUMINAGEN AI PRIVATE LIMITED  
+PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA, LUDHIANA, PUNJAB, INDIA – 141001.
+
+## Technology Stack
+- **Framework**: Next.js (App Router, Static Export)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+
+## Local Development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open `http://localhost:3000` in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Static Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+This generates the static website in the `out/` directory (`output: 'export'`, `images: { unoptimized: true }`). No Node.js runtime is required in production.
 
-To learn more about Next.js, take a look at the following resources:
+## Environment Variables
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Copy `.env.example` to `.env.local` and configure:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `NEXT_PUBLIC_SITE_URL`: Canonical site URL (default: `https://luminagenaipvtltd.com`)
+- `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT`: External form-processing endpoint (e.g., Formspree or Web3Forms). If unset, the contact form displays a configuration notice and does not fake submissions.
 
-## Deploy on Vercel
+## GitHub Actions & Hostinger Deployment
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Pushing to `main` triggers `.github/workflows/deploy.yml`, which builds `out/` and deploys to Hostinger via FTP.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Configure the following **GitHub Repository Secrets**:
+- `HOSTINGER_FTP_SERVER`
+- `HOSTINGER_FTP_USERNAME`
+- `HOSTINGER_FTP_PASSWORD`
+- `HOSTINGER_TARGET_DIR` (e.g., `/public_html/`)
+- `NEXT_PUBLIC_CONTACT_FORM_ENDPOINT` (optional)
