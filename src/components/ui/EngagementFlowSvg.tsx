@@ -1,8 +1,8 @@
 export function EngagementFlowSvg() {
   return (
-    <div className="mt-10 rounded-2xl border border-slate-200 bg-slate-950 p-6 text-white">
+    <div className="mt-10 rounded-2xl border border-slate-200 bg-zinc-950 p-6 text-white">
       <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
-        <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-indigo-400">
+        <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
           HOW WE WORK WITH YOUR TEAM
         </span>
         <span className="font-mono text-[10px] text-slate-400">

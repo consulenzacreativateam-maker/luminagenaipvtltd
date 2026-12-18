@@ -1,7 +1,7 @@
 export function SecurityShieldSvg() {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-slate-950 p-6 text-white">
-      <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-indigo-400">
+    <div className="rounded-2xl border border-slate-200 bg-zinc-950 p-6 text-white">
+      <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
         SECURITY &amp; GOVERNANCE BOUNDARY
       </p>
       <svg

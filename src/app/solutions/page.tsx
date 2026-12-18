@@ -92,7 +92,7 @@ export default function SolutionsPage() {
             </div>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-5 py-3 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-400"
+              className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-5 py-3 text-sm font-semibold text-zinc-950 transition-colors hover:bg-sky-400"
             >
               Contact Us
               <ArrowRight className="h-4 w-4" />

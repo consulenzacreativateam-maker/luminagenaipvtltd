@@ -60,10 +60,10 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-slate-950 bg-enterprise-grid text-white">
+      <section className="relative overflow-hidden bg-zinc-950 bg-enterprise-grid text-white">
         <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 py-16 sm:px-6 sm:py-24 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-6">
-            <p className="inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-indigo-500/10 px-3.5 py-1 font-mono text-xs font-medium text-indigo-300">
+            <p className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3.5 py-1 font-mono text-xs font-medium text-emerald-300">
               ENTERPRISE AI &amp; LLM ENGINEERING
             </p>
             <h1 className="mt-6 text-4xl font-semibold tracking-tight text-white sm:text-5xl">
@@ -92,7 +92,7 @@ export default function HomePage() {
               Direct B2B Inquiries:{' '}
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="text-indigo-300 underline decoration-indigo-500/40 underline-offset-4 hover:text-indigo-200"
+                className="text-emerald-300 underline decoration-emerald-500/40 underline-offset-4 hover:text-emerald-200"
               >
                 {siteConfig.email}
               </a>{' '}
@@ -122,7 +122,7 @@ export default function HomePage() {
               <div>
                 <div className="flex items-center gap-4">
                   <ServiceIcon slug={service.slug} />
-                  <p className="font-mono text-xs font-semibold tracking-[0.16em] text-indigo-600">
+                  <p className="font-mono text-xs font-semibold tracking-[0.16em] text-emerald-600">
                     {service.eyebrow}
                   </p>
                 </div>
@@ -131,7 +131,7 @@ export default function HomePage() {
                 <ul className="mt-5 space-y-2 border-t border-slate-100 pt-4 text-sm text-slate-700">
                   {service.deliverables.slice(0, 3).map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
                       <span>{item}</span>
                     </li>
                   ))}
@@ -140,7 +140,7 @@ export default function HomePage() {
               <div className="mt-6 pt-2">
                 <Link
                   href={`/services#${service.slug}`}
-                  className="text-sm font-semibold text-indigo-600 hover:text-indigo-500"
+                  className="text-sm font-semibold text-emerald-600 hover:text-emerald-500"
                 >
                   View deliverables &amp; scope &rarr;
                 </Link>
@@ -168,7 +168,7 @@ export default function HomePage() {
                 className="rounded-2xl border border-slate-200 bg-slate-50 p-6"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-sm font-bold text-indigo-600">
+                  <span className="font-mono text-sm font-bold text-emerald-600">
                     PHASE {phase.step}
                   </span>
                   <span className="rounded-md bg-slate-200/80 px-2.5 py-0.5 font-mono text-xs font-medium text-slate-700">
@@ -195,7 +195,7 @@ export default function HomePage() {
           />
           <Link
             href="/case-studies"
-            className="shrink-0 text-sm font-semibold text-indigo-600 hover:text-indigo-500"
+            className="shrink-0 text-sm font-semibold text-emerald-600 hover:text-emerald-500"
           >
             All 4 Case Studies &rarr;
           </Link>
@@ -210,7 +210,7 @@ export default function HomePage() {
               className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs"
             >
               <div>
-                <span className="inline-block rounded-md bg-indigo-50 px-2.5 py-1 font-mono text-xs font-semibold text-indigo-700">
+                <span className="inline-block rounded-md bg-emerald-50 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-700">
                   {cs.industry}
                 </span>
                 <h3 className="mt-4 text-lg font-semibold text-slate-900">{cs.title}</h3>
@@ -223,7 +223,7 @@ export default function HomePage() {
                 <p className="mt-1 text-sm font-medium text-slate-900">{cs.outcomes[0]}</p>
                 <Link
                   href={`/case-studies#${cs.slug}`}
-                  className="mt-4 inline-block text-sm font-semibold text-indigo-600 hover:text-indigo-500"
+                  className="mt-4 inline-block text-sm font-semibold text-emerald-600 hover:text-emerald-500"
                 >
                   Inspect blueprint &rarr;
                 </Link>
@@ -234,7 +234,7 @@ export default function HomePage() {
       </section>
 
       {/* Security & Governance */}
-      <section className="bg-slate-950 text-white">
+      <section className="bg-zinc-950 text-white">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
@@ -268,7 +268,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-indigo-500/30 bg-indigo-950/30 p-8 sm:flex-row sm:items-center">
+          <div className="mt-14 flex flex-col items-start justify-between gap-6 rounded-2xl border border-emerald-500/30 bg-emerald-950/30 p-8 sm:flex-row sm:items-center">
             <div>
               <h3 className="text-xl font-semibold text-white">
                 Ready to scope an enterprise AI engagement?

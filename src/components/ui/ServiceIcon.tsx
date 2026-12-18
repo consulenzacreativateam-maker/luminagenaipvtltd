@@ -2,7 +2,7 @@ export function ServiceIcon({ slug }: { slug: string }) {
   switch (slug) {
     case 'llm-api-gateways':
       return (
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-indigo-200 bg-indigo-50 text-indigo-600">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-600">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-6 w-6" aria-hidden="true">
             <rect x="3" y="4" width="6" height="6" rx="1.5" />
             <rect x="15" y="4" width="6" height="6" rx="1.5" />

@@ -6,12 +6,12 @@ export function Footer() {
   const address = siteConfig.registeredAddress?.trim();
 
   return (
-    <footer className="border-t border-slate-800 bg-slate-950 text-slate-300">
+    <footer className="border-t border-slate-800 bg-zinc-950 text-slate-300">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
             <div className="flex items-center gap-3">
-              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-indigo-400/40 bg-indigo-500/15 font-mono text-xs font-bold text-indigo-300">
+              <span className="flex h-8 w-8 items-center justify-center rounded-md border border-emerald-400/40 bg-emerald-500/15 font-mono text-xs font-bold text-emerald-300">
                 VX
               </span>
               <span className="text-base font-semibold text-white">{siteConfig.name}</span>
@@ -24,7 +24,7 @@ export function Footer() {
                 <span className="text-slate-500">Direct Inquiries: </span>
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="font-medium text-indigo-300 hover:text-indigo-200"
+                  className="font-medium text-emerald-300 hover:text-emerald-200"
                 >
                   {siteConfig.email}
                 </a>
@@ -69,7 +69,7 @@ export function Footer() {
               <li>
                 <a
                   href={`mailto:${siteConfig.email}`}
-                  className="text-indigo-300 hover:text-indigo-200"
+                  className="text-emerald-300 hover:text-emerald-200"
                 >
                   Procurement Desk
                 </a>

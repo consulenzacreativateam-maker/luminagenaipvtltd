@@ -5,7 +5,7 @@ export const COMPANY = {
   description:
     "LUMINAGEN AI PRIVATE LIMITED builds enterprise artificial intelligence, predictive analytics, and custom automation systems for modern organizations.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://luminagenaipvtltd.com",
-  email: "contact@luminagenaipvtltd.com",
+  email: "info@luminagenaipvtltd.com",
   address: {
     company: "LUMINAGEN AI PRIVATE LIMITED",
     street: "PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA, LUDHIANA, PUNJAB, INDIA – 141001.",

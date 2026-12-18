@@ -15,7 +15,7 @@ export const metadata: Metadata = buildPageMetadata(
 export default function CaseStudiesPage() {
   return (
     <>
-      <section className="bg-slate-950 bg-enterprise-grid py-16 text-white sm:py-20">
+      <section className="bg-zinc-950 bg-enterprise-grid py-16 text-white sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="CASE STUDIES"
@@ -36,7 +36,7 @@ export default function CaseStudiesPage() {
             <div className="flex flex-col justify-between gap-4 border-b border-slate-100 pb-6 sm:flex-row sm:items-center">
               <div>
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="rounded-md bg-indigo-50 px-2.5 py-1 font-mono text-xs font-semibold text-indigo-700">
+                  <span className="rounded-md bg-emerald-50 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-700">
                     {cs.industry}
                   </span>
                   <span className="font-mono text-xs text-slate-500">

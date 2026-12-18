@@ -10,7 +10,7 @@ export function ModelEcosystemSvg() {
     <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
       <div className="flex flex-col justify-between gap-2 border-b border-slate-100 pb-4 sm:flex-row sm:items-center">
         <div>
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-indigo-600">
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-600">
             VENDOR-NEUTRAL ROUTING MATRIX
           </p>
           <h3 className="mt-1 text-lg font-semibold text-slate-900">

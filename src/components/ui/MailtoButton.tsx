@@ -10,7 +10,7 @@ interface MailtoButtonProps {
 
 const VARIANT_STYLES: Record<NonNullable<MailtoButtonProps['variant']>, string> = {
   primary:
-    'bg-indigo-500 text-white hover:bg-indigo-400 shadow-sm shadow-indigo-500/25 border border-indigo-400/30',
+    'bg-emerald-500 text-white hover:bg-emerald-400 shadow-sm shadow-emerald-500/25 border border-emerald-400/30',
   secondary:
     'bg-slate-900 text-white hover:bg-slate-800 border border-slate-700',
   outline:
@@ -29,7 +29,7 @@ export function MailtoButton({
   return (
     <a
       href={href}
-      className={`inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-400 ${VARIANT_STYLES[variant]} ${className}`}
+      className={`inline-flex items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400 ${VARIANT_STYLES[variant]} ${className}`}
     >
       <span>{label}</span>
       <svg

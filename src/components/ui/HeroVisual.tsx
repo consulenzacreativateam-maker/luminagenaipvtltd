@@ -1,6 +1,6 @@
 export function HeroVisual() {
   return (
-    <div className="relative rounded-2xl border border-slate-800 bg-slate-900/80 p-5 shadow-2xl shadow-indigo-950/50 backdrop-blur-sm">
+    <div className="relative rounded-2xl border border-slate-800 bg-slate-900/80 p-5 shadow-2xl shadow-emerald-950/50 backdrop-blur-sm">
       <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
         <div className="flex items-center gap-2">
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
@@ -8,7 +8,7 @@ export function HeroVisual() {
             ENTERPRISE AI ARCHITECTURE
           </span>
         </div>
-        <span className="rounded bg-indigo-500/15 px-2 py-0.5 font-mono text-[10px] text-indigo-300">
+        <span className="rounded bg-emerald-500/15 px-2 py-0.5 font-mono text-[10px] text-emerald-300">
           ZERO RETENTION
         </span>
       </div>

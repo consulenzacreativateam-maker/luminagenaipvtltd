@@ -14,13 +14,13 @@ export function Header() {
   const primaryInquiry = INQUIRY_TEMPLATES[0];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-zinc-950/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="flex items-center gap-3 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-indigo-400"
+          className="flex items-center gap-3 text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-400"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-indigo-400/40 bg-indigo-500/15 font-mono text-sm font-bold text-indigo-300">
+          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-emerald-400/40 bg-emerald-500/15 font-mono text-sm font-bold text-emerald-300">
             VX
           </span>
           <span className="flex flex-col leading-tight">
@@ -43,7 +43,7 @@ export function Header() {
                 href={link.href}
                 aria-current={active ? 'page' : undefined}
                 className={`text-sm font-medium transition-colors ${
-                  active ? 'text-white underline decoration-indigo-400 underline-offset-8' : 'text-slate-300 hover:text-white'
+                  active ? 'text-white underline decoration-emerald-400 underline-offset-8' : 'text-slate-300 hover:text-white'
                 }`}
               >
                 {link.label}
@@ -76,7 +76,7 @@ export function Header() {
       </div>
 
       {menuOpen ? (
-        <div className="border-t border-slate-800 bg-slate-950 px-4 py-4 md:hidden">
+        <div className="border-t border-slate-800 bg-zinc-950 px-4 py-4 md:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <Link

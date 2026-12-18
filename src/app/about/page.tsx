@@ -38,7 +38,7 @@ export default function AboutPage() {
 
   return (
     <>
-      <section className="bg-slate-950 bg-enterprise-grid py-16 text-white sm:py-20">
+      <section className="bg-zinc-950 bg-enterprise-grid py-16 text-white sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="ABOUT VEXORA"
@@ -69,7 +69,7 @@ export default function AboutPage() {
 
         <div className="mt-10 rounded-2xl border border-slate-200 bg-white p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
           <div>
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-indigo-600">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
               CORPORATE PROFILE
             </p>
             <h2 className="mt-2 text-2xl font-semibold text-slate-900">{siteConfig.legalName}</h2>
@@ -83,7 +83,7 @@ export default function AboutPage() {
               Official Contact:{' '}
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="font-medium text-indigo-600 hover:text-indigo-500"
+                className="font-medium text-emerald-600 hover:text-emerald-500"
               >
                 {siteConfig.email}
               </a>

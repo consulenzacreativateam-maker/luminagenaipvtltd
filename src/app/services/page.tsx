@@ -16,7 +16,7 @@ export const metadata: Metadata = buildPageMetadata(
 export default function ServicesPage() {
   return (
     <>
-      <section className="bg-slate-950 bg-enterprise-grid py-16 text-white sm:py-20">
+      <section className="bg-zinc-950 bg-enterprise-grid py-16 text-white sm:py-20">
         <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="lg:col-span-7">
             <SectionHeader
@@ -49,7 +49,7 @@ export default function ServicesPage() {
               <div className="max-w-3xl">
                 <div className="flex items-center gap-4">
                   <ServiceIcon slug={service.slug} />
-                  <p className="font-mono text-xs font-semibold tracking-[0.18em] text-indigo-600">
+                  <p className="font-mono text-xs font-semibold tracking-[0.18em] text-emerald-600">
                     {service.eyebrow}
                   </p>
                 </div>
@@ -76,7 +76,7 @@ export default function ServicesPage() {
                 <ul className="mt-4 space-y-3 text-sm text-slate-700">
                   {service.deliverables.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-indigo-500" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
                       <span>{item}</span>
                     </li>
                   ))}

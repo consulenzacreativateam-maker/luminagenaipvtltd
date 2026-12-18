@@ -4,7 +4,7 @@ export function ImpactChartsSvg() {
       {/* Chart 1: API Cost Optimization */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-indigo-600">
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-600">
             COST TELEMETRY
           </span>
           <span className="rounded-full bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-700">
