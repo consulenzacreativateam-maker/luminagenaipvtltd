@@ -82,7 +82,7 @@ export function Footer() {
           <p>
             &copy; {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved.
           </p>
-          <p className="font-mono">LUMINAGEN AIdigitalsolutions.com</p>
+          <p className="font-mono">luminagenaipvtltd.com</p>
         </div>
       </div>
     </footer>
