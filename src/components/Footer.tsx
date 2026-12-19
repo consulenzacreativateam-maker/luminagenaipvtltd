@@ -4,7 +4,7 @@ import { COMPANY } from "@/lib/company";
 
 export function Footer() {
   return (
-    <footer className="border-t border-slate-800 bg-zinc-950 text-zinc-200">
+    <footer className="border-t border-zinc-950 bg-zinc-950 text-zinc-200">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-3">
           <div>
@@ -80,7 +80,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 border-t border-slate-800/80 pt-6 text-center text-xs text-zinc-300">
+        <div className="mt-10 border-t border-zinc-950 pt-6 text-center text-xs text-zinc-300">
           © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
         </div>
       </div>

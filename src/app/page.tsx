@@ -117,7 +117,7 @@ export default function HomePage() {
           {SERVICES.map((service) => (
             <div
               key={service.slug}
-              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-7 shadow-xs transition-shadow hover:shadow-md"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-950 bg-zinc-950 p-7 shadow-xs transition-shadow hover:shadow-md"
             >
               <div>
                 <div className="flex items-center gap-4">
@@ -128,7 +128,7 @@ export default function HomePage() {
                 </div>
                 <h3 className="mt-4 text-xl font-semibold text-zinc-100">{service.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-zinc-200">{service.summary}</p>
-                <ul className="mt-5 space-y-2 border-t border-zinc-800/80 pt-4 text-sm text-zinc-300">
+                <ul className="mt-5 space-y-2 border-t border-zinc-950 pt-4 text-sm text-zinc-300">
                   {service.deliverables.slice(0, 3).map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
                       <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500/100" />
@@ -151,7 +151,7 @@ export default function HomePage() {
       </section>
 
       {/* B2B Engagement & Invoicing Model */}
-      <section className="border-y border-zinc-800">
+      <section className="border-y border-zinc-950">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="COMMERCIAL MODEL"
@@ -165,7 +165,7 @@ export default function HomePage() {
             {ENGAGEMENT_PHASES.map((phase) => (
               <div
                 key={phase.step}
-                className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6"
+                className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6"
               >
                 <div className="flex items-center justify-between">
                   <span className="font-mono text-sm font-bold text-emerald-400">
@@ -207,7 +207,7 @@ export default function HomePage() {
           {featuredCases.map((cs) => (
             <article
               key={cs.slug}
-              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs"
             >
               <div>
                 <span className="inline-block rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
@@ -216,7 +216,7 @@ export default function HomePage() {
                 <h3 className="mt-4 text-lg font-semibold text-zinc-100">{cs.title}</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">{cs.challenge}</p>
               </div>
-              <div className="mt-6 border-t border-zinc-800/80 pt-4">
+              <div className="mt-6 border-t border-zinc-950 pt-4">
                 <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-300">
                   Key Outcome
                 </p>
@@ -246,7 +246,7 @@ export default function HomePage() {
               />
             </div>
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+              <div className="overflow-hidden rounded-2xl border border-zinc-950 bg-slate-900">
                 <img
                   src="/images/ai-gateway.jpg"
                   alt="Enterprise AI gateway infrastructure and optical data pathways"
@@ -260,7 +260,7 @@ export default function HomePage() {
             {SECURITY_PILLARS.map((pillar) => (
               <div
                 key={pillar.title}
-                className="rounded-xl border border-slate-800 bg-slate-900/60 p-6"
+                className="rounded-xl border border-zinc-950 bg-slate-900/60 p-6"
               >
                 <h3 className="text-base font-semibold text-white">{pillar.title}</h3>
                 <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">{pillar.detail}</p>

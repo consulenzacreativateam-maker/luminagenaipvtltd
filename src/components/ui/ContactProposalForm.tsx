@@ -71,7 +71,7 @@ export function ContactProposalForm() {
   };
 
   return (
-    <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs sm:p-8">
+    <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs sm:p-8">
       <div className="mb-6">
         <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
           PROPOSAL &amp; SCOPING FORM

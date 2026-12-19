@@ -17,7 +17,7 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-zinc-950/85 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-zinc-950 bg-zinc-950/85 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -67,7 +67,7 @@ export function Navbar() {
 
       {open && (
         <nav
-          className="border-t border-slate-800 bg-zinc-950 px-4 py-4 md:hidden"
+          className="border-t border-zinc-950 bg-zinc-950 px-4 py-4 md:hidden"
           aria-label="Mobile navigation"
         >
           <div className="flex flex-col gap-3">

@@ -48,8 +48,8 @@ export function ArchitectureDiagram({ diagramId }: { diagramId: DiagramId }) {
   const flow = DIAGRAM_FLOWS[diagramId];
 
   return (
-    <div className="rounded-xl border border-slate-800 bg-zinc-950 p-5 text-slate-100">
-      <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
+    <div className="rounded-xl border border-zinc-950 bg-zinc-950 p-5 text-slate-100">
+      <div className="mb-4 flex items-center justify-between border-b border-zinc-950 pb-3">
         <span className="font-mono text-[11px] font-semibold tracking-[0.16em] text-emerald-400">
           {flow.title}
         </span>

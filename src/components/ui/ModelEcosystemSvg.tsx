@@ -7,8 +7,8 @@ export function ModelEcosystemSvg() {
   ];
 
   return (
-    <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs">
-      <div className="flex flex-col justify-between gap-2 border-b border-zinc-800/80 pb-4 sm:flex-row sm:items-center">
+    <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs">
+      <div className="flex flex-col justify-between gap-2 border-b border-zinc-950 pb-4 sm:flex-row sm:items-center">
         <div>
           <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
             VENDOR-NEUTRAL ROUTING MATRIX

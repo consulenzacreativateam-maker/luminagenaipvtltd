@@ -64,7 +64,7 @@ export default function SolutionsPage() {
             const Icon = sol.icon;
             return (
               <MotionSection key={sol.title} delay={idx * 0.08}>
-                <div className="h-full rounded-2xl border border-slate-800 bg-slate-900/60 p-8">
+                <div className="h-full rounded-2xl border border-zinc-950 bg-slate-900/60 p-8">
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-sky-500/10 text-sky-400 ring-1 ring-sky-500/20">
                     <Icon className="h-6 w-6" />
                   </div>

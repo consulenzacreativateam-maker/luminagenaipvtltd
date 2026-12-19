@@ -50,8 +50,8 @@ export function ServiceFlowDiagram({ slug }: { slug: string }) {
   const flow = SERVICE_FLOWS[slug] ?? SERVICE_FLOWS['llm-api-gateways'];
 
   return (
-    <div className="mt-8 rounded-xl border border-zinc-800 bg-zinc-950 p-4 text-white">
-      <div className="mb-3 flex items-center justify-between border-b border-slate-800 pb-2">
+    <div className="mt-8 rounded-xl border border-zinc-950 bg-zinc-950 p-4 text-white">
+      <div className="mb-3 flex items-center justify-between border-b border-zinc-950 pb-2">
         <span className="font-mono text-[10px] font-semibold tracking-[0.18em] text-emerald-300">
           {flow.title}
         </span>

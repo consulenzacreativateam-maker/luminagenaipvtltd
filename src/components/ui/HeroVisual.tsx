@@ -1,7 +1,7 @@
 export function HeroVisual() {
   return (
-    <div className="relative rounded-2xl border border-slate-800 bg-slate-900/80 p-5 shadow-2xl shadow-emerald-950/50 backdrop-blur-sm">
-      <div className="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
+    <div className="relative rounded-2xl border border-zinc-950 bg-slate-900/80 p-5 shadow-2xl shadow-emerald-950/50 backdrop-blur-sm">
+      <div className="mb-4 flex items-center justify-between border-b border-zinc-950 pb-3">
         <div className="flex items-center gap-2">
           <span className="h-2.5 w-2.5 rounded-full bg-emerald-400" />
           <span className="font-mono text-[11px] font-semibold tracking-wider text-slate-300">

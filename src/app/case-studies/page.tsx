@@ -31,9 +31,9 @@ export default function CaseStudiesPage() {
           <article
             key={cs.slug}
             id={cs.slug}
-            className="scroll-mt-24 rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs sm:p-10"
+            className="scroll-mt-24 rounded-2xl border border-zinc-950 bg-zinc-950 p-8 shadow-xs sm:p-10"
           >
-            <div className="flex flex-col justify-between gap-4 border-b border-zinc-800/80 pb-6 sm:flex-row sm:items-center">
+            <div className="flex flex-col justify-between gap-4 border-b border-zinc-950 pb-6 sm:flex-row sm:items-center">
               <div>
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
@@ -95,7 +95,7 @@ export default function CaseStudiesPage() {
                     {cs.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-md border border-zinc-800 bg-zinc-950 px-3 py-1 font-mono text-xs text-zinc-300"
+                        className="rounded-md border border-zinc-950 bg-zinc-950 px-3 py-1 font-mono text-xs text-zinc-300"
                       >
                         {tech}
                       </span>

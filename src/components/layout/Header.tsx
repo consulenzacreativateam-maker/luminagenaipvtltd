@@ -14,7 +14,7 @@ export function Header() {
   const primaryInquiry = INQUIRY_TEMPLATES[0];
 
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-800/80 bg-zinc-950/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-zinc-950 bg-zinc-950/90 backdrop-blur-md">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
         <Link
           href="/"
@@ -63,7 +63,7 @@ export function Header() {
           aria-expanded={menuOpen}
           aria-label="Toggle navigation menu"
           onClick={() => setMenuOpen((prev) => !prev)}
-          className="inline-flex items-center justify-center rounded-lg border border-slate-800 p-2 text-slate-300 hover:bg-slate-900 hover:text-white md:hidden"
+          className="inline-flex items-center justify-center rounded-lg border border-zinc-950 p-2 text-slate-300 hover:bg-slate-900 hover:text-white md:hidden"
         >
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} className="h-5 w-5">
             {menuOpen ? (
@@ -76,7 +76,7 @@ export function Header() {
       </div>
 
       {menuOpen ? (
-        <div className="border-t border-slate-800 bg-zinc-950 px-4 py-4 md:hidden">
+        <div className="border-t border-zinc-950 bg-zinc-950 px-4 py-4 md:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-3">
             {NAV_LINKS.map((link) => (
               <Link

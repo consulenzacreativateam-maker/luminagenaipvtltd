@@ -27,7 +27,7 @@ export default function ServicesPage() {
             />
           </div>
           <div className="lg:col-span-5">
-            <div className="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+            <div className="overflow-hidden rounded-2xl border border-zinc-950 bg-slate-900">
               <img
                 src="/images/ai-gateway.jpg"
                 alt="Enterprise AI infrastructure nodes and optical routing"
@@ -43,9 +43,9 @@ export default function ServicesPage() {
           <article
             key={service.slug}
             id={service.slug}
-            className="scroll-mt-24 rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs sm:p-10"
+            className="scroll-mt-24 rounded-2xl border border-zinc-950 bg-zinc-950 p-8 shadow-xs sm:p-10"
           >
-            <div className="flex flex-col justify-between gap-6 border-b border-zinc-800/80 pb-6 lg:flex-row lg:items-start">
+            <div className="flex flex-col justify-between gap-6 border-b border-zinc-950 pb-6 lg:flex-row lg:items-start">
               <div className="max-w-3xl">
                 <div className="flex items-center gap-4">
                   <ServiceIcon slug={service.slug} />
@@ -96,7 +96,7 @@ export default function ServicesPage() {
                   ))}
                 </ul>
 
-                <div className="mt-6 rounded-xl border border-zinc-800 bg-zinc-950 p-4">
+                <div className="mt-6 rounded-xl border border-zinc-950 bg-zinc-950 p-4">
                   <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-300">
                     Commercial Model
                   </p>
@@ -111,7 +111,7 @@ export default function ServicesPage() {
           </article>
         ))}
 
-        <div className="rounded-2xl border border-zinc-800 bg-slate-900 p-8 text-white sm:flex sm:items-center sm:justify-between">
+        <div className="rounded-2xl border border-zinc-950 bg-slate-900 p-8 text-white sm:flex sm:items-center sm:justify-between">
           <div>
             <h2 className="text-xl font-semibold">Need a combined multi-pillar architecture?</h2>
             <p className="mt-1.5 text-sm text-slate-300">

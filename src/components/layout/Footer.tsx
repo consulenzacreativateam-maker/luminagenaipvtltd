@@ -6,7 +6,7 @@ export function Footer() {
   const address = siteConfig.registeredAddress?.trim();
 
   return (
-    <footer className="border-t border-slate-800 bg-zinc-950 text-slate-300">
+    <footer className="border-t border-zinc-950 bg-zinc-950 text-slate-300">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-4">
           <div className="md:col-span-2">
@@ -78,7 +78,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-slate-800/80 pt-6 text-xs text-zinc-300 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-zinc-950 pt-6 text-xs text-zinc-300 sm:flex-row sm:items-center">
           <p>
             &copy; {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved.
           </p>

@@ -1,6 +1,6 @@
 export function SecurityShieldSvg() {
   return (
-    <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 text-white">
+    <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 text-white">
       <div className="flex items-center justify-between">
         <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
           LUMINAGEN AI SECURITY &amp; GOVERNANCE

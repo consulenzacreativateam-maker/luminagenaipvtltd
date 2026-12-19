@@ -55,7 +55,7 @@ export function CaseStudyMetricSvg({ diagramId }: { diagramId: DiagramId }) {
   const afterW = Math.round((m.afterPct / 100) * 280);
 
   return (
-    <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-4">
+    <div className="rounded-xl border border-zinc-950 bg-zinc-950 p-4">
       <div className="flex items-center justify-between">
         <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-300">
           {m.primaryLabel}

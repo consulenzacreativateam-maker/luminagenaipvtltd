@@ -5,10 +5,10 @@ export function CompanyInfoSection() {
   return (
     <section
       aria-labelledby="company-info-heading"
-      className="border-t border-slate-800/80 bg-slate-900/40 py-16"
+      className="border-t border-zinc-950 bg-slate-900/40 py-16"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/80 p-8 sm:p-10">
+        <div className="rounded-2xl border border-zinc-950 bg-slate-900/80 p-8 sm:p-10">
           <div className="flex items-center gap-3 text-sky-400">
             <Building2 className="h-6 w-6" />
             <h2

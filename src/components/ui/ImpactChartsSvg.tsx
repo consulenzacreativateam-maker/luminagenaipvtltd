@@ -2,7 +2,7 @@ export function ImpactChartsSvg() {
   return (
     <div className="mt-12 grid gap-6 lg:grid-cols-3">
       {/* Chart 1: API Cost Optimization */}
-      <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs">
         <div className="flex items-center justify-between">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-400">
             COST TELEMETRY
@@ -54,7 +54,7 @@ export function ImpactChartsSvg() {
       </div>
 
       {/* Chart 2: Grounded Retrieval Accuracy */}
-      <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs">
         <div className="flex items-center justify-between">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-cyan-400">
             EVALUATION BENCHMARK
@@ -113,7 +113,7 @@ export function ImpactChartsSvg() {
       </div>
 
       {/* Chart 3: Back-Office Throughput */}
-      <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs">
+      <div className="rounded-2xl border border-zinc-950 bg-zinc-950 p-6 shadow-xs">
         <div className="flex items-center justify-between">
           <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-300">
             OPERATIONS VELOCITY

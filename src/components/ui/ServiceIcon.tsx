@@ -32,7 +32,7 @@ export function ServiceIcon({ slug }: { slug: string }) {
       );
     default:
       return (
-        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-zinc-800 bg-slate-100 text-zinc-300">
+        <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-zinc-950 bg-slate-100 text-zinc-300">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} className="h-6 w-6" aria-hidden="true">
             <path strokeLinecap="round" strokeLinejoin="round" d="M3 12h4l3-7 4 14 3-7h4" />
           </svg>
