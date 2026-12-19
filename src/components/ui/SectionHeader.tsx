@@ -13,7 +13,7 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   return (
     <div className="max-w-3xl">
-      <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
+      <p className="text-sm font-medium text-emerald-400">
         {eyebrow}
       </p>
       <h2
