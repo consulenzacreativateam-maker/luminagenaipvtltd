@@ -151,7 +151,7 @@ export default function HomePage() {
       </section>
 
       {/* B2B Engagement & Invoicing Model */}
-      <section className="border-y border-zinc-800 bg-zinc-900/80">
+      <section className="border-y border-zinc-800">
         <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="COMMERCIAL MODEL"
