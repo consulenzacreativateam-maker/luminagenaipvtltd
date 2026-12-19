@@ -122,7 +122,7 @@ export default function ServicesPage() {
             <MailtoButton
               label="Contact Engineering"
               subject="Combined AI & LLM Architecture Inquiry"
-              body={'Hello Vexora Team,\n\nWe would like to discuss a multi-pillar AI engagement.\n\nCompany:\nObjectives:'}
+              body={'Hello LUMINAGEN AI Team,\n\nWe would like to discuss a multi-pillar AI engagement.\n\nCompany:\nObjectives:'}
               variant="primary"
             />
           </div>

@@ -50,7 +50,7 @@ export default function CaseStudiesPage() {
               <MailtoButton
                 label="Request Similar Architecture"
                 subject={`Architecture Inquiry: ${cs.title}`}
-                body={`Hello Vexora Team,\n\nWe would like to discuss an architecture similar to "${cs.title}" (${cs.industry}).\n\nCompany:\nTarget Use Case:\nTimeline:`}
+                body={`Hello LUMINAGEN AI Team,\n\nWe would like to discuss an architecture similar to "${cs.title}" (${cs.industry}).\n\nCompany:\nTarget Use Case:\nTimeline:`}
                 variant="secondary"
                 className="shrink-0"
               />

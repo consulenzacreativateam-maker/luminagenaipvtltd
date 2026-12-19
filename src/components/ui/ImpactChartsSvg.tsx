@@ -16,7 +16,7 @@ export function ImpactChartsSvg() {
         </h3>
         <svg
           role="img"
-          aria-label="Bar chart comparing unmanaged LLM API spend at 100% versus Vexora Gateway at 58%"
+          aria-label="Bar chart comparing unmanaged LLM API spend at 100% versus LUMINAGEN AI Gateway at 58%"
           viewBox="0 0 320 150"
           className="mt-4 h-auto w-full"
         >
@@ -29,7 +29,7 @@ export function ImpactChartsSvg() {
           <text x="72" y="20" textAnchor="middle" fill="#64748b" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="600">
             100%
           </text>
-          <text x="72" y="138" textAnchor="middle" fill="#475569" fontSize="10.5">
+          <text x="72" y="138" textAnchor="middle" fill="#a1a1aa" fontSize="10.5">
             Direct Keys
           </text>
 
@@ -38,17 +38,17 @@ export function ImpactChartsSvg() {
           <text x="160" y="46" textAnchor="middle" fill="#059669" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="600">
             72%
           </text>
-          <text x="160" y="138" textAnchor="middle" fill="#475569" fontSize="10.5">
+          <text x="160" y="138" textAnchor="middle" fill="#a1a1aa" fontSize="10.5">
             Tiered Router
           </text>
 
           {/* Bar 3: Cached + Routed */}
           <rect x="222" y="67" width="52" height="53" rx="6" fill="#059669" />
-          <text x="248" y="59" textAnchor="middle" fill="#312e81" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">
+          <text x="248" y="59" textAnchor="middle" fill="#6ee7b7" fontSize="11" fontFamily="ui-monospace, monospace" fontWeight="700">
             58%
           </text>
-          <text x="248" y="138" textAnchor="middle" fill="#0f172a" fontSize="10.5" fontWeight="600">
-            Vexora Core
+          <text x="248" y="138" textAnchor="middle" fill="#f4f4f5" fontSize="10.5" fontWeight="600">
+            LUMINAGEN Core
           </text>
         </svg>
       </div>

@@ -17,7 +17,7 @@ const METRICS: Record<DiagramId, MetricSpec> = {
     beforePct: 100,
     afterPct: 58,
     beforeLabel: 'Before (Direct Keys)',
-    afterLabel: 'After (Vexora Gateway)',
+    afterLabel: 'After (LUMINAGEN AI Gateway)',
     accent: '#10b981',
   },
   'legal-rag': {

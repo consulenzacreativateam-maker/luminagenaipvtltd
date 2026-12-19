@@ -9,7 +9,7 @@ import { ModelEcosystemSvg } from '@/components/ui/ModelEcosystemSvg';
 
 export const metadata: Metadata = buildPageMetadata(
   'About & Governance',
-  'Learn about Vexora Digital Solutions, our Global / Remote-First engineering model, vendor-neutral LLM strategy, and enterprise security standards.',
+  'Learn about LUMINAGEN AI Digital Solutions, our Global / Remote-First engineering model, vendor-neutral LLM strategy, and enterprise security standards.',
   '/about'
 );
 
@@ -41,7 +41,7 @@ export default function AboutPage() {
       <section className="bg-zinc-950 bg-enterprise-grid py-16 text-white sm:py-20">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            eyebrow="ABOUT VEXORA"
+            eyebrow="ABOUT LUMINAGEN AI"
             title="Dedicated to Production-Grade AI Infrastructure"
             description={`${siteConfig.name} operates as a ${siteConfig.operatingMode} B2B AI engineering practice partnering with technical leaders worldwide.`}
             dark

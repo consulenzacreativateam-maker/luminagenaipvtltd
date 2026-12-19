@@ -38,7 +38,7 @@ export function ModelEcosystemSvg() {
 
         <rect x="238" y="28" width="176" height="94" rx="14" fill="#312e81" stroke="#10b981" strokeWidth="2" />
         <text x="326" y="62" textAnchor="middle" fill="#fff" fontSize="13.5" fontWeight="700">
-          Vexora Abstraction
+          LUMINAGEN AI Abstraction
         </text>
         <text x="326" y="82" textAnchor="middle" fill="#c7d2fe" fontSize="10.5" fontFamily="ui-monospace, monospace">
           Fallback + Eval + PII
