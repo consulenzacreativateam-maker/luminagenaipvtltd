@@ -21,7 +21,7 @@ export function CompanyInfoSection() {
 
           <div className="mt-6 grid gap-6 md:grid-cols-2">
             <div className="space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-200">
                 Legal Entity &amp; Registered Address
               </p>
               <address className="not-italic text-sm leading-relaxed text-slate-200">
@@ -36,7 +36,7 @@ export function CompanyInfoSection() {
             </div>
 
             <div className="space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+              <p className="text-xs font-semibold uppercase tracking-wider text-zinc-200">
                 Official Channels
               </p>
               <div className="space-y-2.5 text-sm text-slate-300">

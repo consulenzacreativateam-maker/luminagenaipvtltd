@@ -16,12 +16,12 @@ export function Footer() {
               </span>
               <span className="text-base font-semibold text-white">{siteConfig.name}</span>
             </div>
-            <p className="mt-4 max-w-md text-sm leading-relaxed text-slate-400">
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-zinc-200">
               {siteConfig.description}
             </p>
             <div className="mt-5 space-y-1 text-sm">
               <p>
-                <span className="text-slate-500">Direct Inquiries: </span>
+                <span className="text-zinc-300">Direct Inquiries: </span>
                 <a
                   href={`mailto:${siteConfig.email}`}
                   className="font-medium text-emerald-300 hover:text-emerald-200"
@@ -29,13 +29,13 @@ export function Footer() {
                   {siteConfig.email}
                 </a>
               </p>
-              <p className="text-slate-400">Operations: {siteConfig.operatingMode}</p>
-              {address ? <p className="text-slate-400">Registered Office: {address}</p> : null}
+              <p className="text-zinc-200">Operations: {siteConfig.operatingMode}</p>
+              {address ? <p className="text-zinc-200">Registered Office: {address}</p> : null}
             </div>
           </div>
 
           <div>
-            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-zinc-200">
               Navigation
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -55,7 +55,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">
+            <h3 className="font-mono text-xs font-semibold uppercase tracking-[0.18em] text-zinc-200">
               Solutions
             </h3>
             <ul className="mt-4 space-y-2.5 text-sm">
@@ -78,7 +78,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-slate-800/80 pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
+        <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-slate-800/80 pt-6 text-xs text-zinc-300 sm:flex-row sm:items-center">
           <p>
             &copy; {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved.
           </p>

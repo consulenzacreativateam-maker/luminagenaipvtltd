@@ -57,7 +57,7 @@ export function CaseStudyMetricSvg({ diagramId }: { diagramId: DiagramId }) {
   return (
     <div className="rounded-xl border border-zinc-800 bg-zinc-950 p-4">
       <div className="flex items-center justify-between">
-        <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-500">
+        <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-zinc-300">
           {m.primaryLabel}
         </span>
         <span

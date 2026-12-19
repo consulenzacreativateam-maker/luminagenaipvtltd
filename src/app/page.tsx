@@ -88,7 +88,7 @@ export default function HomePage() {
                 Explore Case Studies
               </Link>
             </div>
-            <p className="mt-6 font-mono text-xs text-slate-400">
+            <p className="mt-6 font-mono text-xs text-zinc-200">
               Direct B2B Inquiries:{' '}
               <a
                 href={`mailto:${siteConfig.email}`}
@@ -122,12 +122,12 @@ export default function HomePage() {
               <div>
                 <div className="flex items-center gap-4">
                   <ServiceIcon slug={service.slug} />
-                  <p className="font-mono text-xs font-semibold tracking-[0.16em] text-emerald-600">
+                  <p className="font-mono text-xs font-semibold tracking-[0.16em] text-emerald-400">
                     {service.eyebrow}
                   </p>
                 </div>
                 <h3 className="mt-4 text-xl font-semibold text-zinc-100">{service.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-zinc-400">{service.summary}</p>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-200">{service.summary}</p>
                 <ul className="mt-5 space-y-2 border-t border-zinc-800/80 pt-4 text-sm text-zinc-300">
                   {service.deliverables.slice(0, 3).map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
@@ -140,7 +140,7 @@ export default function HomePage() {
               <div className="mt-6 pt-2">
                 <Link
                   href={`/services#${service.slug}`}
-                  className="text-sm font-semibold text-emerald-600 hover:text-emerald-500"
+                  className="text-sm font-semibold text-emerald-400 hover:text-emerald-500"
                 >
                   View deliverables &amp; scope &rarr;
                 </Link>
@@ -168,7 +168,7 @@ export default function HomePage() {
                 className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-sm font-bold text-emerald-600">
+                  <span className="font-mono text-sm font-bold text-emerald-400">
                     PHASE {phase.step}
                   </span>
                   <span className="rounded-md bg-slate-200/80 px-2.5 py-0.5 font-mono text-xs font-medium text-zinc-300">
@@ -176,7 +176,7 @@ export default function HomePage() {
                   </span>
                 </div>
                 <h3 className="mt-4 text-lg font-semibold text-zinc-100">{phase.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">
                   {phase.description}
                 </p>
               </div>
@@ -195,7 +195,7 @@ export default function HomePage() {
           />
           <Link
             href="/case-studies"
-            className="shrink-0 text-sm font-semibold text-emerald-600 hover:text-emerald-500"
+            className="shrink-0 text-sm font-semibold text-emerald-400 hover:text-emerald-500"
           >
             All 4 Case Studies &rarr;
           </Link>
@@ -214,16 +214,16 @@ export default function HomePage() {
                   {cs.industry}
                 </span>
                 <h3 className="mt-4 text-lg font-semibold text-zinc-100">{cs.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">{cs.challenge}</p>
+                <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">{cs.challenge}</p>
               </div>
               <div className="mt-6 border-t border-zinc-800/80 pt-4">
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-300">
                   Key Outcome
                 </p>
                 <p className="mt-1 text-sm font-medium text-zinc-100">{cs.outcomes[0]}</p>
                 <Link
                   href={`/case-studies#${cs.slug}`}
-                  className="mt-4 inline-block text-sm font-semibold text-emerald-600 hover:text-emerald-500"
+                  className="mt-4 inline-block text-sm font-semibold text-emerald-400 hover:text-emerald-500"
                 >
                   Inspect blueprint &rarr;
                 </Link>
@@ -263,7 +263,7 @@ export default function HomePage() {
                 className="rounded-xl border border-slate-800 bg-slate-900/60 p-6"
               >
                 <h3 className="text-base font-semibold text-white">{pillar.title}</h3>
-                <p className="mt-2.5 text-sm leading-relaxed text-slate-400">{pillar.detail}</p>
+                <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">{pillar.detail}</p>
               </div>
             ))}
           </div>

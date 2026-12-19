@@ -10,14 +10,14 @@ export function ModelEcosystemSvg() {
     <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
       <div className="flex flex-col justify-between gap-2 border-b border-zinc-800/80 pb-4 sm:flex-row sm:items-center">
         <div>
-          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-600">
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
             VENDOR-NEUTRAL ROUTING MATRIX
           </p>
           <h3 className="mt-1 text-lg font-semibold text-zinc-100">
             Zero Lock-In Across Foundation Models
           </h3>
         </div>
-        <span className="font-mono text-xs text-slate-500">1 Unified Enterprise API</span>
+        <span className="font-mono text-xs text-zinc-300">1 Unified Enterprise API</span>
       </div>
 
       <svg

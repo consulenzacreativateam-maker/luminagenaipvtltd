@@ -53,7 +53,7 @@ export function ArchitectureDiagram({ diagramId }: { diagramId: DiagramId }) {
         <span className="font-mono text-[11px] font-semibold tracking-[0.16em] text-emerald-400">
           {flow.title}
         </span>
-        <span className="font-mono text-[10px] uppercase tracking-wider text-slate-500">
+        <span className="font-mono text-[10px] uppercase tracking-wider text-zinc-300">
           Static Spec
         </span>
       </div>

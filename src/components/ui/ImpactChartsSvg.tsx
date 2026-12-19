@@ -4,7 +4,7 @@ export function ImpactChartsSvg() {
       {/* Chart 1: API Cost Optimization */}
       <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-600">
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-emerald-400">
             COST TELEMETRY
           </span>
           <span className="rounded-full bg-emerald-500/10 px-2.5 py-0.5 font-mono text-xs font-semibold text-emerald-300">
@@ -56,10 +56,10 @@ export function ImpactChartsSvg() {
       {/* Chart 2: Grounded Retrieval Accuracy */}
       <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs">
         <div className="flex items-center justify-between">
-          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-cyan-700">
+          <span className="font-mono text-[11px] font-semibold uppercase tracking-wider text-cyan-400">
             EVALUATION BENCHMARK
           </span>
-          <span className="rounded-full bg-cyan-50 px-2.5 py-0.5 font-mono text-xs font-semibold text-cyan-800">
+          <span className="rounded-full bg-cyan-500/15 px-2.5 py-0.5 font-mono text-xs font-semibold text-cyan-300">
             96%+ Grounded
           </span>
         </div>

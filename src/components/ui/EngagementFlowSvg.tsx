@@ -5,7 +5,7 @@ export function EngagementFlowSvg() {
         <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.18em] text-emerald-400">
           HOW WE WORK WITH YOUR TEAM
         </span>
-        <span className="font-mono text-[10px] text-slate-400">
+        <span className="font-mono text-[10px] text-zinc-200">
           EMAIL &rarr; SOW &rarr; PRODUCTION
         </span>
       </div>

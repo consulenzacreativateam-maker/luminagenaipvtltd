@@ -39,7 +39,7 @@ export default function CaseStudiesPage() {
                   <span className="rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
                     {cs.industry}
                   </span>
-                  <span className="font-mono text-xs text-slate-500">
+                  <span className="font-mono text-xs text-zinc-300">
                     {cs.engagementType}
                   </span>
                 </div>
@@ -59,22 +59,22 @@ export default function CaseStudiesPage() {
             <div className="mt-8 grid gap-8 lg:grid-cols-2">
               <div className="space-y-4">
                 <div>
-                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                     Client Challenge
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">{cs.challenge}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-200">{cs.challenge}</p>
                 </div>
                 <div>
-                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                     Engineering Solution
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-zinc-400">{cs.solution}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-zinc-200">{cs.solution}</p>
                 </div>
               </div>
 
               <div className="space-y-6">
                 <div>
-                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                     Measured Business Outcomes
                   </h3>
                   <ul className="mt-3 space-y-2.5 text-sm font-medium text-slate-800">
@@ -88,7 +88,7 @@ export default function CaseStudiesPage() {
                 </div>
 
                 <div>
-                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                  <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                     Reference Stack
                   </h3>
                   <div className="mt-3 flex flex-wrap gap-2">

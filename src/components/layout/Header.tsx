@@ -27,7 +27,7 @@ export function Header() {
             <span className="text-sm font-semibold tracking-tight text-white sm:text-base">
               {siteConfig.name}
             </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-slate-400">
+            <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-zinc-200">
               Enterprise AI &amp; LLM Systems
             </span>
           </span>

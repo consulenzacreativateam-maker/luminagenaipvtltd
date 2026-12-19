@@ -55,7 +55,7 @@ export function ServiceFlowDiagram({ slug }: { slug: string }) {
         <span className="font-mono text-[10px] font-semibold tracking-[0.18em] text-emerald-300">
           {flow.title}
         </span>
-        <span className="font-mono text-[10px] text-slate-500">VECTOR PIPELINE</span>
+        <span className="font-mono text-[10px] text-zinc-300">VECTOR PIPELINE</span>
       </div>
       <svg
         role="img"

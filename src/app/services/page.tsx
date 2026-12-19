@@ -49,14 +49,14 @@ export default function ServicesPage() {
               <div className="max-w-3xl">
                 <div className="flex items-center gap-4">
                   <ServiceIcon slug={service.slug} />
-                  <p className="font-mono text-xs font-semibold tracking-[0.18em] text-emerald-600">
+                  <p className="font-mono text-xs font-semibold tracking-[0.18em] text-emerald-400">
                     {service.eyebrow}
                   </p>
                 </div>
                 <h2 className="mt-4 text-2xl font-semibold text-zinc-100 sm:text-3xl">
                   {service.title}
                 </h2>
-                <p className="mt-3 text-base leading-relaxed text-zinc-400">{service.summary}</p>
+                <p className="mt-3 text-base leading-relaxed text-zinc-200">{service.summary}</p>
               </div>
               <div className="shrink-0">
                 <MailtoButton
@@ -70,7 +70,7 @@ export default function ServicesPage() {
 
             <div className="mt-8 grid gap-8 md:grid-cols-2">
               <div>
-                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                   Core Deliverables
                 </h3>
                 <ul className="mt-4 space-y-3 text-sm text-zinc-300">
@@ -84,20 +84,20 @@ export default function ServicesPage() {
               </div>
 
               <div>
-                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-300">
                   Typical Enterprise Use Cases
                 </h3>
                 <ul className="mt-4 space-y-3 text-sm text-zinc-300">
                   {service.useCases.map((item) => (
                     <li key={item} className="flex items-start gap-2.5">
-                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-500" />
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-cyan-500/150" />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
 
                 <div className="mt-6 rounded-xl border border-zinc-800 bg-zinc-950 p-4">
-                  <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                  <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-zinc-300">
                     Commercial Model
                   </p>
                   <p className="mt-1 text-sm font-medium text-zinc-100">

@@ -57,7 +57,7 @@ export default function AboutPage() {
               className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs"
             >
               <h2 className="text-xl font-semibold text-zinc-100">{item.title}</h2>
-              <p className="mt-3 text-sm leading-relaxed text-zinc-400">{item.body}</p>
+              <p className="mt-3 text-sm leading-relaxed text-zinc-200">{item.body}</p>
             </div>
           ))}
         </div>
@@ -69,21 +69,21 @@ export default function AboutPage() {
 
         <div className="mt-10 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
           <div>
-            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
+            <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
               CORPORATE PROFILE
             </p>
             <h2 className="mt-2 text-2xl font-semibold text-zinc-100">{siteConfig.legalName}</h2>
-            <p className="mt-2 text-sm text-zinc-400">
+            <p className="mt-2 text-sm text-zinc-200">
               Operating Model: {siteConfig.operatingMode}
             </p>
             {address ? (
-              <p className="mt-1 text-sm text-zinc-400">Registered Office: {address}</p>
+              <p className="mt-1 text-sm text-zinc-200">Registered Office: {address}</p>
             ) : null}
-            <p className="mt-1 text-sm text-zinc-400">
+            <p className="mt-1 text-sm text-zinc-200">
               Official Contact:{' '}
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="font-medium text-emerald-600 hover:text-emerald-500"
+                className="font-medium text-emerald-400 hover:text-emerald-500"
               >
                 {siteConfig.email}
               </a>

@@ -71,7 +71,7 @@ export default function SolutionsPage() {
                   <h2 className="mt-6 text-xl font-semibold text-white">
                     {sol.title}
                   </h2>
-                  <p className="mt-3 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-3 text-sm leading-relaxed text-zinc-200">
                     {sol.description}
                   </p>
                 </div>

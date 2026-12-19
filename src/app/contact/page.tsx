@@ -33,20 +33,20 @@ export default function ContactPage() {
         <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <div>
-              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
+              <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
                 OFFICIAL B2B INBOX
               </p>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="mt-2 block text-2xl font-semibold text-zinc-100 hover:text-emerald-600 sm:text-3xl"
+                className="mt-2 block text-2xl font-semibold text-zinc-100 hover:text-emerald-400 sm:text-3xl"
               >
                 {siteConfig.email}
               </a>
-              <p className="mt-2 text-sm text-zinc-400">
+              <p className="mt-2 text-sm text-zinc-200">
                 {siteConfig.operatingMode} &bull; Typical proposal response within 1 business day.
               </p>
               {address ? (
-                <p className="mt-1 text-sm text-zinc-400">Registered Office: {address}</p>
+                <p className="mt-1 text-sm text-zinc-200">Registered Office: {address}</p>
               ) : null}
             </div>
             <CopyEmailButton email={siteConfig.email} />
@@ -61,7 +61,7 @@ export default function ContactPage() {
           <h2 className="text-xl font-semibold text-zinc-100">
             Pre-Formatted Email Templates
           </h2>
-          <p className="mt-2 text-sm text-zinc-400">
+          <p className="mt-2 text-sm text-zinc-200">
             Select the template that matches your engagement. Clicking opens your default email
             client addressed to {siteConfig.email}.
           </p>
@@ -77,7 +77,7 @@ export default function ContactPage() {
                     {tpl.badge}
                   </span>
                   <h3 className="mt-4 text-lg font-semibold text-zinc-100">{tpl.title}</h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-zinc-400">
+                  <p className="mt-2.5 text-sm leading-relaxed text-zinc-200">
                     {tpl.description}
                   </p>
                 </div>
@@ -96,7 +96,7 @@ export default function ContactPage() {
         </div>
 
         <div className="mt-14 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs">
-          <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
+          <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
             B2B PROCUREMENT &amp; INVOICING
           </p>
           <h2 className="mt-2 text-xl font-semibold text-zinc-100">
@@ -105,21 +105,21 @@ export default function ContactPage() {
           <div className="mt-6 grid gap-6 md:grid-cols-3">
             <div>
               <h3 className="text-sm font-semibold text-zinc-100">1. Statement of Work (SOW)</h3>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+              <p className="mt-2 text-sm leading-relaxed text-zinc-200">
                 Following your initial email, we schedule a technical scoping review and deliver a
                 fixed-scope SOW outlining architecture deliverables, timelines, and acceptance criteria.
               </p>
             </div>
             <div>
               <h3 className="text-sm font-semibold text-zinc-100">2. Milestone &amp; Retainer Billing</h3>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+              <p className="mt-2 text-sm leading-relaxed text-zinc-200">
                 Implementation sprints are billed against verified delivery milestones via corporate
                 invoice; ongoing AI operations and SLA governance run on predictable monthly retainers.
               </p>
             </div>
             <div>
               <h3 className="text-sm font-semibold text-zinc-100">3. Response SLA</h3>
-              <p className="mt-2 text-sm leading-relaxed text-zinc-400">
+              <p className="mt-2 text-sm leading-relaxed text-zinc-200">
                 All procurement and engineering inquiries sent to {siteConfig.email} receive a
                 response from a principal engineer within 1 business day.
               </p>

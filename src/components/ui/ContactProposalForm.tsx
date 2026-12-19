@@ -73,13 +73,13 @@ export function ContactProposalForm() {
   return (
     <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs sm:p-8">
       <div className="mb-6">
-        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-600">
+        <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
           PROPOSAL &amp; SCOPING FORM
         </p>
         <h2 className="mt-2 text-2xl font-semibold text-zinc-100">
           Request a B2B Proposal
         </h2>
-        <p className="mt-1.5 text-sm text-zinc-400">
+        <p className="mt-1.5 text-sm text-zinc-200">
           Submit your requirements below to prepare a scoped inquiry for{' '}
           <span className="font-medium text-zinc-100">{siteConfig.email}</span>.
         </p>
@@ -232,7 +232,7 @@ export function ContactProposalForm() {
           </div>
 
           <div className="flex flex-col justify-between gap-3 pt-1 sm:flex-row sm:items-center">
-            <p className="text-xs text-slate-500">
+            <p className="text-xs text-zinc-300">
               Routes directly to {siteConfig.email} &bull; No third-party tracking.
             </p>
             <button
