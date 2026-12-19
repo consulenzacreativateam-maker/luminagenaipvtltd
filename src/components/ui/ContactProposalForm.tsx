@@ -71,7 +71,7 @@ export function ContactProposalForm() {
   };
 
   return (
-    <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs sm:p-8">
+    <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs sm:p-8">
       <div className="mb-6">
         <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
           PROPOSAL &amp; SCOPING FORM
@@ -109,7 +109,7 @@ export function ContactProposalForm() {
             <button
               type="button"
               onClick={() => setStatus('idle')}
-              className="rounded-lg border border-emerald-300 bg-zinc-900/80 px-4 py-2.5 text-xs font-semibold text-emerald-900 hover:bg-emerald-100"
+              className="rounded-lg border border-emerald-300 bg-zinc-950 px-4 py-2.5 text-xs font-semibold text-emerald-900 hover:bg-emerald-100"
             >
               Edit Details
             </button>
@@ -139,7 +139,7 @@ export function ContactProposalForm() {
                 value={formData.name}
                 onChange={handleChange}
                 placeholder="Alex Morgan"
-                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
               />
             </div>
 
@@ -155,7 +155,7 @@ export function ContactProposalForm() {
                 value={formData.email}
                 onChange={handleChange}
                 placeholder="alex@company.com"
-                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
               />
             </div>
           </div>
@@ -173,7 +173,7 @@ export function ContactProposalForm() {
                 value={formData.company}
                 onChange={handleChange}
                 placeholder="Acme Enterprise Ltd"
-                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
               />
             </div>
 
@@ -186,7 +186,7 @@ export function ContactProposalForm() {
                 name="engagementScope"
                 value={formData.engagementScope}
                 onChange={handleChange}
-                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+                className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
               >
                 {SCOPE_OPTIONS.map((opt) => (
                   <option key={opt} value={opt}>
@@ -206,7 +206,7 @@ export function ContactProposalForm() {
               name="service"
               value={formData.service}
               onChange={handleChange}
-              className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+              className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
             >
               {SERVICES.map((svc) => (
                 <option key={svc.slug} value={svc.title}>
@@ -227,7 +227,7 @@ export function ContactProposalForm() {
               value={formData.message}
               onChange={handleChange}
               placeholder="Briefly describe your use case, data sources, compliance requirements, and target launch window..."
-              className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-900/80 focus:outline-none"
+              className="w-full rounded-lg border border-slate-300 bg-zinc-950 px-3.5 py-2.5 text-sm text-zinc-100 placeholder-slate-400 focus:border-emerald-500 focus:bg-zinc-950 focus:outline-none"
             />
           </div>
 

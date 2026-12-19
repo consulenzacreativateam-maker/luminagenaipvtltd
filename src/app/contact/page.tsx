@@ -30,7 +30,7 @@ export default function ContactPage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs">
+        <div className="rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs">
           <div className="flex flex-col justify-between gap-6 sm:flex-row sm:items-center">
             <div>
               <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
@@ -70,7 +70,7 @@ export default function ContactPage() {
             {INQUIRY_TEMPLATES.map((tpl) => (
               <div
                 key={tpl.id}
-                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs"
+                className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs"
               >
                 <div>
                   <span className="inline-block rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">
@@ -95,7 +95,7 @@ export default function ContactPage() {
           </div>
         </div>
 
-        <div className="mt-14 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs">
+        <div className="mt-14 rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs">
           <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
             B2B PROCUREMENT &amp; INVOICING
           </p>

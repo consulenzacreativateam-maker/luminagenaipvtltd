@@ -117,7 +117,7 @@ export default function HomePage() {
           {SERVICES.map((service) => (
             <div
               key={service.slug}
-              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/80 p-7 shadow-xs transition-shadow hover:shadow-md"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-7 shadow-xs transition-shadow hover:shadow-md"
             >
               <div>
                 <div className="flex items-center gap-4">
@@ -207,7 +207,7 @@ export default function HomePage() {
           {featuredCases.map((cs) => (
             <article
               key={cs.slug}
-              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-900/80 p-6 shadow-xs"
+              className="flex flex-col justify-between rounded-2xl border border-zinc-800 bg-zinc-950 p-6 shadow-xs"
             >
               <div>
                 <span className="inline-block rounded-md bg-emerald-500/10 px-2.5 py-1 font-mono text-xs font-semibold text-emerald-300">

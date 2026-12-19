@@ -19,7 +19,7 @@ export function CopyEmailButton({ email }: { email: string }) {
     <button
       type="button"
       onClick={handleCopy}
-      className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-zinc-900/80 px-4 py-2 text-xs font-semibold text-zinc-300 transition-colors hover:bg-slate-100"
+      className="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-zinc-950 px-4 py-2 text-xs font-semibold text-zinc-300 transition-colors hover:bg-slate-100"
     >
       {copied ? 'Copied to Clipboard' : 'Copy Email Address'}
     </button>

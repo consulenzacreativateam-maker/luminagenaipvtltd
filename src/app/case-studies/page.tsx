@@ -31,7 +31,7 @@ export default function CaseStudiesPage() {
           <article
             key={cs.slug}
             id={cs.slug}
-            className="scroll-mt-24 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs sm:p-10"
+            className="scroll-mt-24 rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs sm:p-10"
           >
             <div className="flex flex-col justify-between gap-4 border-b border-zinc-800/80 pb-6 sm:flex-row sm:items-center">
               <div>

@@ -54,7 +54,7 @@ export default function AboutPage() {
           {PRINCIPLES.map((item) => (
             <div
               key={item.title}
-              className="rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs"
+              className="rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs"
             >
               <h2 className="text-xl font-semibold text-zinc-100">{item.title}</h2>
               <p className="mt-3 text-sm leading-relaxed text-zinc-200">{item.body}</p>
@@ -67,7 +67,7 @@ export default function AboutPage() {
           <SecurityShieldSvg />
         </div>
 
-        <div className="mt-10 rounded-2xl border border-zinc-800 bg-zinc-900/80 p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
+        <div className="mt-10 rounded-2xl border border-zinc-800 bg-zinc-950 p-8 shadow-xs sm:flex sm:items-center sm:justify-between">
           <div>
             <p className="font-mono text-xs font-semibold uppercase tracking-wider text-emerald-400">
               CORPORATE PROFILE
