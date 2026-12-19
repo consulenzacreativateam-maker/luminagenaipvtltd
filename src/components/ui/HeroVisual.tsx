@@ -15,7 +15,7 @@ export function HeroVisual() {
 
       <svg
         role="img"
-        aria-label="Vexora Enterprise AI Architecture showing Company Data connected through Vexora Gateway and Guardrails to AI Models and Business Outcomes"
+        aria-label="LUMINAGEN AI Enterprise AI Architecture showing Company Data connected through LUMINAGEN Gateway and Guardrails to AI Models and Business Outcomes"
         viewBox="0 0 520 340"
         className="h-auto w-full"
       >
@@ -47,7 +47,7 @@ export function HeroVisual() {
           </text>
 
           <rect x="32" y="56" width="136" height="58" rx="10" fill="#0f172a" stroke="#334155" strokeWidth="1.5" />
-          <circle cx="52" cy="85" r="10" fill="#312e81" />
+          <circle cx="52" cy="85" r="10" fill="#064e3b" />
           <path d="M48 85h8M52 81v8" stroke="#6ee7b7" strokeWidth="1.8" strokeLinecap="round" />
           <text x="70" y="81" fill="#f8fafc" fontSize="12" fontWeight="600">Documents</text>
           <text x="70" y="97" fill="#94a3b8" fontSize="10">PDFs, SOPs, Wikis</text>
@@ -73,9 +73,9 @@ export function HeroVisual() {
         {/* Center Hub: Vexora Gateway */}
         <g>
           <rect x="208" y="82" width="134" height="158" rx="14" fill="#020617" stroke="#10b981" strokeWidth="2" />
-          <rect x="208" y="82" width="134" height="28" rx="14" fill="#312e81" />
-          <text x="275" y="100" textAnchor="middle" fill="#e0e7ff" fontSize="10" fontFamily="ui-monospace, monospace" fontWeight="700">
-            VEXORA CORE
+          <rect x="208" y="82" width="134" height="28" rx="14" fill="#064e3b" />
+          <text x="275" y="100" textAnchor="middle" fill="#d1fae5" fontSize="10" fontFamily="ui-monospace, monospace" fontWeight="700">
+            LUMINAGEN CORE
           </text>
 
           <rect x="220" y="122" width="110" height="28" rx="6" fill="#0f172a" stroke="#334155" />
