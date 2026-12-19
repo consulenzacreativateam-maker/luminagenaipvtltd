@@ -16,19 +16,11 @@ export function SectionHeader({
       <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-emerald-400">
         {eyebrow}
       </p>
-      <h2
-        className={`mt-3 text-3xl font-semibold tracking-tight sm:text-4xl ${
-          dark ? 'text-white' : 'text-zinc-100'
-        }`}
-      >
+      <h2 className="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl">
         {title}
       </h2>
       {description ? (
-        <p
-          className={`mt-4 text-base leading-relaxed sm:text-lg ${
-            dark ? 'text-slate-300' : 'text-zinc-400'
-          }`}
-        >
+        <p className="mt-4 text-base leading-relaxed text-zinc-200 sm:text-lg">
           {description}
         </p>
       ) : null}
