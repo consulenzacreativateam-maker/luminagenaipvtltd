@@ -14,7 +14,7 @@ export const siteConfig: SiteConfig = {
   legalName: 'LUMINAGEN AI PRIVATE LIMITED',
   domain: 'https://luminagenaipvtltd.com',
   email: 'info@luminagenaipvtltd.com',
-  operatingMode: 'Ludhiana, Punjab, India & Global',
+  operatingMode: 'Noida, Uttar Pradesh, India & Global',
   registeredAddress:
     'PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA, LUDHIANA, PUNJAB, INDIA – 141001.',
   tagline: 'Enterprise AI & LLM Engineering Partner',
