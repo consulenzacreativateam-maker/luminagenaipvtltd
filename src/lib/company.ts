@@ -8,10 +8,10 @@ export const COMPANY = {
   email: "info@luminagenaipvtltd.com",
   address: {
     company: "LUMINAGEN AI PRIVATE LIMITED",
-    street: "PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA, LUDHIANA, PUNJAB, INDIA – 141001.",
-    locality: "Ludhiana",
-    region: "Punjab",
-    postalCode: "141001",
+    street: "UNIT NO.13, BHUTANI ALPHATHUM, PROJECT SECTOR-90, EXPRESSWAY NOIDA, NOIDA, GAUTAMBUDDHA NAGAR, UTTAR PRADESH, INDIA – 201305.",
+    locality: "Noida",
+    region: "Uttar Pradesh",
+    postalCode: "201305",
     country: "IN",
   },
 } as const;
@@ -24,10 +24,10 @@ export const ORGANIZATION_JSON_LD = {
   email: COMPANY.email,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA",
-    addressLocality: "LUDHIANA",
-    addressRegion: "PUNJAB",
-    postalCode: "141001",
+    streetAddress: "UNIT NO.13, BHUTANI ALPHATHUM, PROJECT SECTOR-90, EXPRESSWAY NOIDA",
+    addressLocality: "NOIDA",
+    addressRegion: "UTTAR PRADESH",
+    postalCode: "201305",
     addressCountry: "IN",
   },
 };

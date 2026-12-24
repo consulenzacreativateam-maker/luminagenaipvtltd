@@ -16,7 +16,7 @@ export const siteConfig: SiteConfig = {
   email: 'info@luminagenaipvtltd.com',
   operatingMode: 'Noida, Uttar Pradesh, India & Global',
   registeredAddress:
-    'PHASE 2 URBAN ESTATE, DUGRI ROAD, LUDHIANA, LUDHIANA, PUNJAB, INDIA – 141001.',
+    'UNIT NO.13, BHUTANI ALPHATHUM, PROJECT SECTOR-90, EXPRESSWAY NOIDA, NOIDA, GAUTAMBUDDHA NAGAR, UTTAR PRADESH, INDIA – 201305.',
   tagline: 'Enterprise AI & LLM Engineering Partner',
   description:
     'LUMINAGEN AI PRIVATE LIMITED engineers production LLM API gateways, private enterprise RAG platforms, autonomous workflow agents, and managed AI infrastructure for B2B organizations.',
